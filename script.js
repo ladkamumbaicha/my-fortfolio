@@ -45,3 +45,14 @@ window.addEventListener('resize', () => {
     document.body.classList.remove('menu-open');
   }
 });
+
+// Reliable Back to Top behavior
+const backTop = document.querySelector('.back-top');
+backTop?.addEventListener('click', (event) => {
+  event.preventDefault();
+  window.scrollTo({
+    top: 0,
+    left: 0,
+    behavior: 'smooth'
+  });
+});
