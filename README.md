@@ -1,10 +1,17 @@
-# Daksh Vasani — DV Studio inspired portfolio
+# Daksh Vasani — DV Studio client portfolio
 
-A complete, standalone static portfolio redesign in the same green and black theme. Extract the ZIP and upload the entire folder contents (index.html and assets folder) to your Vercel project. Choose Other as the framework preset and no build command.
+Deploy this static website to Vercel: extract and upload the **entire folder contents**, including index.html and assets. Use the Other framework preset, without a build command.
 
-- DV Studio colours: black #10110f, lime #d5fa62, foreground #f2f2e9.
-- DV Studio text selection: purple #a855f7 with white text, including Firefox support. Native mobile selection handles and embedded external websites are controlled by the browser/OS or their own CSS.
-- DM Sans fonts are bundled locally from the user's DV Studio project.
-- Projects 01, 02 (MBDPL Cricket Auction), and 03, all project links, GitHub profile, and existing contact details are preserved.
-- Live previews require the external websites to be online and allow iframe embedding. Each card has direct links and an interaction toggle.
-- Responsive breakpoints, reduced-motion support, keyboard focus indicators and scroll progress indicator are included.
+## What's included
+- New full-width, client-focused hero without the two old cards.
+- Animated selected-work explorer with 4 accessible project tabs and direct live website links. Projects: Ganpati Mandal Locator, MBDPL Cricket Auction, Mandal Website, Ganpati Invitation (https://ganpati-invitation.cc.cd/).
+- Entry fades, scroll reveal, tab transitions, hover animations and reduced-motion support.
+- DV Studio #10110f / #d5fa62 colours and locally bundled DM Sans fonts.
+- Purple selection (#a855f7) with dark selected text (#10110f). Toolkit text is non-selectable; the entire button fills purple on hover, focus or tap (tap toggles a persistent highlight).
+- WhatsApp share link, native share sheet if supported (otherwise copy link), business enquiry email (support@dakshvasaniportfolio.dpdns.org), contact and GitHub links. Availability is displayed as Working online.
+- Open Graph and Twitter Card title, description and 1200×630 JPG preview image. The favicon is included.
+
+## Social share preview
+The canonical URL and Open Graph image use https://dakshvasaniportfolio.dpdns.org/ (the portfolio domain previously provided). After deploying, verify that https://dakshvasaniportfolio.dpdns.org/assets/social-preview.jpg loads publicly. If using a different domain, replace every occurrence of the canonical domain in index.html and regenerate/update the social preview graphic with the correct URL if desired. WhatsApp and Instagram's link previews depend on each app and its cache; they may not show immediately or in every sharing surface.
+
+Embedded websites must be publicly reachable and permit iframe embedding. Direct links work independently of embedding. Native mobile selection handles and selection styling within external iframes are controlled by the OS/browser or the embedded website.

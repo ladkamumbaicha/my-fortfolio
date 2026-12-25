@@ -4,267 +4,350 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <meta name="theme-color" content="#10110f">
-  <meta name="description" content="Daksh Vasani — creative developer and digital artist in Mumbai. Discover selected websites and get in touch.">
-  <title>Daksh Vasani — Creative Developer</title>
+  <title>Daksh Vasani — Creative Developer | DV Studio</title>
+  <meta name="description" content="Daksh Vasani, a creative developer working online. Explore modern websites, live auction platforms, digital experiences and my selected work.">
+  <link rel="canonical" href="https://dakshvasaniportfolio.dpdns.org/">
+  <link rel="icon" type="image/png" href="assets/icon.png">
+  <link rel="apple-touch-icon" href="assets/icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="DV Studio">
+  <meta property="og:title" content="Daksh Vasani — Websites that make an impact.">
+  <meta property="og:description" content="Explore my selected projects, live website previews and creative development work. Available for online projects.">
+  <meta property="og:url" content="https://dakshvasaniportfolio.dpdns.org/">
+  <meta property="og:image" content="https://dakshvasaniportfolio.dpdns.org/assets/social-preview.jpg">
+  <meta property="og:image:secure_url" content="https://dakshvasaniportfolio.dpdns.org/assets/social-preview.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Daksh Vasani, creative developer. Websites that make an impact. Black and lime DV Studio branding.">
+  <meta property="og:locale" content="en_IN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Daksh Vasani — Websites that make an impact.">
+  <meta name="twitter:description" content="Explore my selected projects, live website previews and creative development work.">
+  <meta name="twitter:image" content="https://dakshvasaniportfolio.dpdns.org/assets/social-preview.jpg">
   <style>
     @font-face{font-family:"DM Sans";font-weight:400;src:url("assets/dm-sans-regular.woff") format("woff");font-display:swap}
     @font-face{font-family:"DM Sans";font-weight:700;src:url("assets/dm-sans-bold.woff") format("woff");font-display:swap}
-    :root{color-scheme:dark;--bg:#10110f;--fg:#f2f2e9;--dim:#a6aaa1;--green:#d5fa62;--panel:#181b16;--line:#ffffff1c;--purple:#a855f7;--radius:22px;--mono:ui-monospace,SFMono-Regular,Consolas,monospace}
+    :root{color-scheme:dark;--bg:#10110f;--fg:#f2f2e9;--dim:#a6aaa1;--green:#d5fa62;--purple:#a855f7;--line:#ffffff1b;--panel:#191c17;--radius:22px;--mono:ui-monospace,SFMono-Regular,Consolas,monospace;--ease:cubic-bezier(.22,.75,.22,1)}
     *{box-sizing:border-box}
-    ::selection{background:#a855f7;color:#fff}
-    ::-moz-selection{background:#a855f7;color:#fff}
-    html{scroll-behavior:smooth;scroll-padding-top:100px;-webkit-text-size-adjust:100%}
-    body{margin:0;min-height:100vh;background:var(--bg);color:var(--fg);font:400 16px/1.5 "DM Sans",Arial,sans-serif;-webkit-font-smoothing:antialiased}
-    a{color:inherit;text-decoration:none}
-    button{font:inherit;color:inherit;cursor:pointer}
-    a,button{-webkit-tap-highlight-color:#a855f738}
-    a:focus-visible,button:focus-visible{outline:2px solid var(--purple);outline-offset:4px}
-    .shell{width:min(1380px,calc(100% - 84px));margin-inline:auto}
-    .mono{font:11px/1.5 var(--mono);letter-spacing:.07em;text-transform:uppercase}
-    .dim{color:var(--dim)}
-    .green{color:var(--green)}
+    ::selection{background:#a855f7;color:#10110f;text-shadow:none}
+    ::-moz-selection{background:#a855f7;color:#10110f;text-shadow:none}
+    html{scroll-behavior:smooth;scroll-padding-top:108px;-webkit-text-size-adjust:100%}
+    body{margin:0;min-height:100vh;background:var(--bg);color:var(--fg);font:400 16px/1.55 "DM Sans",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+    a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;cursor:pointer}
+    a,button{-webkit-tap-highlight-color:#a855f73d}
+    :focus-visible{outline:2px solid #c89aff;outline-offset:4px}
+    .wrap{width:min(1360px,calc(100% - 80px));margin-inline:auto}
+    .green{color:var(--green)}.dim{color:var(--dim)}
+    .mono{font:11px/1.5 var(--mono);letter-spacing:.065em;text-transform:uppercase}
     .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
-    .skip{position:fixed;top:10px;left:10px;z-index:50;padding:12px 18px;color:#10110f;background:var(--green);transform:translateY(-150%);border-radius:8px}
+    .skip{position:fixed;z-index:100;left:12px;top:12px;transform:translateY(-150%);background:var(--green);color:var(--bg);padding:12px 20px;border-radius:10px}
     .skip:focus{transform:none}
-    .nav-shell{position:sticky;top:0;z-index:20;background:#10110fe8;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
-    .nav-inner{display:flex;justify-content:space-between;align-items:center;gap:18px;min-height:76px}
-    .wordmark{display:flex;align-items:center;gap:11px;font-weight:700;white-space:nowrap}
-    .wordmark-mark{width:43px;height:43px;display:grid;place-items:center;background:var(--green);color:var(--bg);border-radius:12px;font-size:25px;font-weight:700;letter-spacing:-.09em;line-height:1}
-    .wordmark-text{font-size:14px;line-height:1.2}
-    .wordmark-text span{display:block;font-size:10px;color:var(--dim);font-weight:400;letter-spacing:.01em;margin-top:3px}
-    .nav-links{display:flex;align-items:center;gap:4px;background:#ffffff06;border:1px solid var(--line);padding:5px;border-radius:100px}
-    .nav-links a{padding:9px 18px;font-size:13px;color:var(--dim);border-radius:100px;transition:background .2s,color .2s}
-    .nav-links a:hover,.nav-links a[aria-current="location"]{background:#ffffff0d;color:var(--green)}
-    .nav-actions{display:flex;gap:8px;align-items:center}
-    .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:46px;padding:12px 19px;border:1px solid var(--line);border-radius:10px;background:transparent;color:var(--fg);font-size:14px;font-weight:700;transition:background .22s,color .22s,border-color .22s,transform .22s}
-    .btn:hover{background:var(--green);color:var(--bg);border-color:var(--green);transform:translateY(-2px)}
-    .btn-solid{background:var(--green);color:var(--bg);border-color:var(--green)}
-    .btn-solid:hover{background:#e3ff9d;border-color:#e3ff9d;color:#10110f}
-    .nav-actions .btn{min-height:39px;font-size:12px;padding:9px 14px}
-    .arrow{font-size:17px;line-height:1;display:inline-block;transition:transform .2s}
-    a:hover .arrow{transform:translate(2px,-2px)}
-    .progress{position:absolute;bottom:-1px;left:0;height:2px;background:var(--green);width:0%;pointer-events:none}
-    .hero{padding:60px 0 49px}
-    .hero-top{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:23px}
-    .status{display:inline-flex;align-items:center;gap:9px;font-size:12px;color:var(--dim)}
-    .status::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 10px #d5fa6280;flex:none}
-    .hero-grid{display:grid;grid-template-columns:minmax(0,1.85fr) minmax(0,1fr);gap:14px}
-    .hero-copy{min-width:0;display:flex;flex-direction:column;justify-content:space-between;border:1px solid var(--line);border-radius:var(--radius);padding:clamp(25px,4vw,57px);background:radial-gradient(ellipse at 95% 0%,#d5fa6210,transparent 55%),#151713}
-    .hero-name{font-size:15px;color:var(--dim);margin:0 0 22px}
-    h1{font-size:clamp(60px,7.7vw,116px);font-weight:700;line-height:.89;letter-spacing:-.085em;margin:0;overflow-wrap:normal}
-    h1 .green{display:block}
-    .hero-bottom{margin-top:44px;display:flex;flex-wrap:wrap;gap:24px;align-items:end;justify-content:space-between}
-    .hero-bottom p{max-width:330px;color:var(--dim);font-size:16px;line-height:1.6;margin:0}
-    .hero-links{display:flex;gap:8px;flex-wrap:wrap}
-    .identity{position:relative;min-width:0;min-height:440px;overflow:hidden;border-radius:var(--radius);isolation:isolate;background:var(--green);color:#10110f;display:flex;flex-direction:column;justify-content:space-between;padding:24px}
-    .identity-top,.identity-bottom{position:relative;z-index:2;display:flex;justify-content:space-between;align-items:center;gap:10px}
-    .identity-top .mono,.identity-bottom .mono{font-size:10px;font-weight:bold}
-    .identity-bottom strong{font-size:23px;line-height:1.1;letter-spacing:-.045em}
-    .identity-bottom strong span{display:block;font-size:12px;font-weight:400;letter-spacing:0;margin-top:5px}
-    .identity-visual{position:absolute;inset:50px 12px 70px;display:grid;place-items:center;pointer-events:none}
-    .identity-visual::before{content:"";position:absolute;width:88%;aspect-ratio:1;border:1px solid #10110f40;border-radius:50%;box-shadow:0 0 0 15px #10110f08,0 0 0 30px #10110f07;transform:rotate(-20deg)}
-    .identity-visual::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent 0px,transparent 23px,#10110f0b 23px,#10110f0b 24px);mask-image:radial-gradient(circle,#000 25%,transparent 75%)}
-    .dv-type{position:relative;z-index:1;display:block;font-size:clamp(115px,17vw,240px);font-weight:700;line-height:.9;letter-spacing:-.14em;padding-right:.14em;transform:rotate(-8deg);animation:mark-float 6s ease-in-out infinite}
-    @keyframes mark-float{50%{transform:rotate(-5deg) translateY(-9px)}}
-    .location-pin{width:34px;height:34px;display:grid;place-items:center;flex:none;border:1px solid #10110f60;border-radius:50%;font-size:21px}
-    .hero-strip{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:14px;padding:14px 1px;color:var(--dim);border-bottom:1px solid var(--line)}
-    .hero-strip a{color:var(--green)}
-    section{padding:68px 0;border-bottom:1px solid var(--line)}
-    .section-heading{display:flex;justify-content:space-between;gap:25px;align-items:flex-end;margin-bottom:30px}
-    .section-heading h2{font-size:clamp(42px,6.4vw,90px);font-weight:700;line-height:.98;letter-spacing:-.07em;margin:0}
-    .section-heading p{color:var(--dim);font-size:14px;line-height:1.55;margin:0 0 3px;max-width:280px}
-    .project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
-    .project{border:1px solid var(--line);background:#151714;border-radius:var(--radius);overflow:hidden;min-width:0;transition:transform .26s,border-color .26s;display:flex;flex-direction:column}
-    .project:hover{border-color:#d5fa6266;transform:translateY(-3px)}
-    .project-featured{border-color:#d5fa6270}
-    .project-preview{padding:12px 12px 0;min-width:0}
-    .preview{border:1px solid #ffffff1b;background:#10110f;border-radius:15px;overflow:hidden;min-width:0}
-    .browser-bar{display:flex;align-items:center;gap:10px;padding:10px 12px;background:#20231e;border-bottom:1px solid var(--line);min-width:0}
-    .lights{display:flex;gap:5px;flex:none}
-    .lights i{width:7px;height:7px;display:block;background:#757970;border-radius:50%}
-    .lights i:first-child{background:#e68078}.lights i:nth-child(2){background:#f0ca71}.lights i:last-child{background:#a7d972}
-    .browser-address{min-width:0;flex:1;text-overflow:ellipsis;overflow:hidden;white-space:nowrap;padding:6px 9px;border-radius:6px;background:#ffffff06;color:var(--dim);font:10px var(--mono)}
-    .browser-open{color:var(--green);font-size:16px;flex:none;padding:2px 4px}
-    .frame-window{position:relative;aspect-ratio:16/10;overflow:hidden;background:#10110f}
-    iframe{position:absolute;display:block;top:0;left:0;width:1200px;height:750px;border:0;transform:scale(var(--preview-scale,.4));transform-origin:top left;background:white;pointer-events:none}
+    .header{position:sticky;top:0;z-index:30;background:#10110fe8;backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border-bottom:1px solid var(--line);animation:header-in .7s var(--ease) both}
+    .header-row{display:flex;min-height:76px;align-items:center;justify-content:space-between;gap:18px}
+    .brand{display:flex;align-items:center;gap:11px;white-space:nowrap}
+    .brand-mark{width:42px;height:42px;display:grid;place-items:center;background:var(--green);color:var(--bg);border-radius:12px;letter-spacing:-.1em;font-size:25px;font-weight:700;line-height:1}
+    .brand-name{font-size:15px;font-weight:700;line-height:1.1}
+    .brand-name small{display:block;color:var(--dim);font-size:10px;font-weight:400;margin-top:5px}
+    nav{display:flex;align-items:center;gap:4px;border:1px solid var(--line);padding:5px;border-radius:100px;background:#ffffff03}
+    nav a{padding:9px 20px;color:var(--dim);border-radius:100px;font-size:13px;transition:background .2s,color .2s}
+    nav a:hover,nav a[aria-current="location"]{color:var(--green);background:#ffffff0d}
+    .header-actions{display:flex;gap:8px}
+    .btn{display:inline-flex;justify-content:center;align-items:center;gap:10px;min-height:46px;padding:12px 19px;border:1px solid var(--line);border-radius:12px;background:#ffffff03;color:var(--fg);font-size:14px;font-weight:700;transition:transform .25s var(--ease),background .2s,color .2s,border-color .2s}
+    .btn:hover{transform:translateY(-3px);background:#ffffff0c;border-color:#ffffff50}
+    .btn-primary{background:var(--green);color:var(--bg);border-color:var(--green)}
+    .btn-primary:hover{background:#e6ff9c;border-color:#e6ff9c;color:var(--bg)}
+    .header-actions .btn{min-height:40px;padding:9px 13px;font-size:12px}
+    .arrow{display:inline-block;font-size:18px;line-height:1;transition:transform .25s var(--ease)}
+    .btn:hover .arrow{transform:translate(2px,-2px)}
+    .progress{position:absolute;bottom:-1px;left:0;background:var(--green);height:2px;width:0;pointer-events:none}
+    @keyframes header-in{from{opacity:0;transform:translateY(-12px)}to{opacity:1;transform:none}}
+    .hero{position:relative;isolation:isolate;min-height:650px;display:grid;place-items:center;text-align:center;padding:clamp(90px,10vw,154px) 0 65px;border-bottom:1px solid var(--line);overflow:hidden}
+    .hero-atmosphere{pointer-events:none;position:absolute;inset:0;z-index:-1;overflow:hidden;background:radial-gradient(ellipse 70% 90% at 50% 39%,#d5fa6211,transparent 63%),radial-gradient(ellipse at 50% 90%,#90ca2308,transparent 50%)}
+    .halo{width:min(1000px,110vw);aspect-ratio:1;position:absolute;top:51%;left:50%;border-radius:50%;border:1px solid #d5fa621b;transform:translate(-50%,-50%);mask-image:linear-gradient(0deg,transparent 0%,#000 37%,#000 72%,transparent 100%)}
+    .halo:before,.halo:after{content:"";position:absolute;inset:8%;border:1px solid #d5fa6214;border-radius:50%}
+    .halo:after{inset:16%}
+    .halo-dots{position:absolute;inset:0;background-image:radial-gradient(#d5fa6266 1px,transparent 1px);background-size:34px 34px;mask-image:radial-gradient(ellipse 65% 54% at 50% 50%,transparent 30%,#000 70%,transparent 100%);opacity:.28}
+    .hero-content{position:relative;max-width:1080px;width:100%}
+    .hero-kicker{display:inline-flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px 14px;margin-bottom:25px;color:var(--dim);font-size:13px}
+    .availability{display:inline-flex;align-items:center;gap:8px}
+    .availability:before{content:"";width:8px;height:8px;flex:none;background:var(--green);border-radius:50%;box-shadow:0 0 12px #d5fa6299;animation:pulse 3s ease-in-out infinite}
+    @keyframes pulse{50%{box-shadow:0 0 0 7px #d5fa6212}}
+    .hero-separator{color:#ffffff40}
+    .hero h1{margin:0 auto;font-size:clamp(65px,8.9vw,128px);font-weight:700;line-height:.9;letter-spacing:-.082em}
+    .hero h1 .line{display:block}
+    .hero h1 .highlight{color:var(--green)}
+    .hero p{max-width:570px;margin:31px auto 25px;color:var(--dim);font-size:clamp(16px,1.5vw,20px);line-height:1.65}
+    .hero-actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
+    .hero-actions .btn{min-height:51px;padding:14px 21px}
+    .hero-meta{margin:39px auto 0;color:var(--dim);font-size:12px;display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
+    .hero-meta span+span:before{content:"·";margin-right:10px;color:var(--green)}
+    .fade-in{animation:fade-in .85s var(--ease) both;animation-delay:var(--delay,0s)}
+    @keyframes fade-in{from{opacity:0;transform:translateY(24px);filter:blur(5px)}to{opacity:1;transform:none;filter:blur(0)}}
+    .hero-bottom{display:flex;position:relative;justify-content:space-between;gap:15px;align-items:center;padding:16px 0;color:var(--dim);border-bottom:1px solid var(--line)}
+    .hero-bottom a{color:var(--green)}
+    .service-strip{display:flex;gap:10px 18px;flex-wrap:wrap}
+    .service-strip span:not(:last-child):after{content:"✳";margin-left:18px;color:var(--green)}
+    section{padding:86px 0;border-bottom:1px solid var(--line)}
+    .section-head{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:32px}
+    .section-head h2{font-size:clamp(43px,6.4vw,92px);font-weight:700;line-height:.92;letter-spacing:-.075em;margin:0}
+    .section-head p{color:var(--dim);max-width:280px;font-size:14px;line-height:1.6;margin:0}
+    .work-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin-bottom:13px}
+    .work-tabs[hidden]{display:none}
+    .work-tab{min-width:0;display:flex;align-items:center;gap:12px;justify-content:space-between;text-align:left;padding:16px 15px;min-height:74px;background:#171a15;border:1px solid var(--line);border-radius:15px;transition:border-color .2s,background .2s,transform .2s}
+    .work-tab span{min-width:0}.work-tab strong{display:block;font-size:14px;line-height:1.2;overflow-wrap:anywhere}
+    .work-tab .tab-number{font:11px/1.2 var(--mono);color:var(--dim);margin-bottom:6px;display:block}
+    .work-tab .tab-arrow{font-size:19px;color:var(--dim);flex:none;transition:transform .2s}
+    .work-tab:hover{border-color:#d5fa6260;transform:translateY(-2px)}
+    .work-tab[aria-selected="true"]{background:var(--green);color:var(--bg);border-color:var(--green)}
+    .work-tab[aria-selected="true"] .tab-number,.work-tab[aria-selected="true"] .tab-arrow{color:#10110f}
+    .work-tab[aria-selected="true"] .tab-arrow{transform:rotate(45deg)}
+    .project-panel{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,.8fr);min-width:0;gap:22px;align-items:stretch;min-height:380px;border:1px solid var(--line);border-radius:var(--radius);padding:16px;background:radial-gradient(ellipse 65% 60% at 100% 0%,#d5fa620c,transparent),#151714;margin-bottom:14px}
+    .project-panel[hidden]{display:none}
+    .project-panel.panel-enter{animation:panel-fade .5s var(--ease) both}
+    @keyframes panel-fade{from{opacity:.3;transform:translateY(10px)}to{opacity:1;transform:none}}
+    .preview{min-width:0;background:#10110f;border:1px solid var(--line);border-radius:15px;overflow:hidden;display:flex;flex-direction:column}
+    .browser-bar{display:flex;gap:10px;align-items:center;padding:11px 12px;background:#20231e;border-bottom:1px solid var(--line)}
+    .lights{display:flex;gap:5px;flex:none}.lights i{width:7px;height:7px;border-radius:50%;display:block;background:#777c71}.lights i:first-child{background:#e68078}.lights i:nth-child(2){background:#f0ca71}.lights i:last-child{background:#a7d972}
+    .browser-address{flex:1;min-width:0;font:10px var(--mono);color:var(--dim);padding:7px 8px;background:#ffffff06;border-radius:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .browser-open{font-size:17px;color:var(--green);flex:none;padding:0 4px}
+    .frame-window{position:relative;aspect-ratio:16/10;overflow:hidden;background:#111}
+    .frame-window iframe{display:block;position:absolute;top:0;left:0;width:1200px;height:750px;transform:scale(var(--preview-scale,.4));transform-origin:top left;border:0;background:#fff;pointer-events:none}
     .preview.interactive iframe{pointer-events:auto}
-    .preview-tools{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;padding:8px 11px}
-    .live{display:flex;align-items:center;gap:6px;font:10px var(--mono);color:var(--green);text-transform:uppercase}
-    .live::before{content:"";width:6px;height:6px;background:var(--green);border-radius:50%}
-    .preview-toggle{border:1px solid var(--line);background:transparent;border-radius:7px;font-size:11px;padding:7px 10px;min-height:34px}
+    .preview-tools{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;padding:9px 12px;margin-top:auto}
+    .live{display:inline-flex;align-items:center;gap:7px;color:var(--green);font:10px var(--mono);text-transform:uppercase;letter-spacing:.035em}
+    .live:before{content:"";width:6px;height:6px;border-radius:50%;background:var(--green)}
+    .preview-toggle{min-height:35px;padding:7px 10px;background:transparent;border:1px solid var(--line);border-radius:7px;font-size:11px;transition:background .2s,color .2s}
     .preview-toggle:hover,.preview-toggle[aria-pressed="true"]{background:var(--green);color:var(--bg)}
     .preview-open{font-size:11px;color:var(--dim)}.preview-open:hover{color:var(--green)}
-    .project-body{display:flex;align-items:start;gap:13px;flex:1;padding:23px 21px 25px;min-width:0}
-    .project-meta{min-width:0;flex:1}
-    .project-number{display:flex;gap:8px;align-items:center;color:var(--dim);font-size:11px;margin-bottom:10px}
-    .project-number b{font:700 11px var(--mono);color:var(--green)}
-    .project h3{margin:0 0 9px;font-size:clamp(23px,3vw,40px);font-weight:700;letter-spacing:-.052em;line-height:1.06;overflow-wrap:anywhere}
-    .project p{margin:0;font-size:14px;line-height:1.6;color:var(--dim)}
-    .project-link{display:grid;place-items:center;flex:none;width:46px;height:46px;border:1px solid var(--line);border-radius:12px;color:var(--green);font-size:24px;transition:background .2s,color .2s,border .2s}
-    .project-link:hover,.project-featured .project-link{background:var(--green);color:var(--bg);border-color:var(--green)}
-    .project-featured .project-link:hover{background:#e5ffa0}
-    .project-wide{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);align-items:center}
-    .project-wide .project-preview{padding:12px}
-    .project-wide .project-body{padding:30px;align-items:flex-start}
-    .project-wide .project-meta{max-width:430px}
-    .preview-note{color:var(--dim);font-size:12px;margin:17px 0 0}
-    .about-grid{display:grid;grid-template-columns:1.3fr .85fr;gap:15px;align-items:stretch}
-    .bio,.toolkit,.github-card{border:1px solid var(--line);border-radius:var(--radius);background:#161814;min-width:0;padding:clamp(24px,4vw,44px)}
-    .bio{display:flex;flex-direction:column;justify-content:space-between;min-height:290px;background:radial-gradient(ellipse at 100% 100%,#d5fa6210,transparent 55%),#161814}
-    .bio h3{font-size:clamp(34px,5vw,66px);line-height:1.03;letter-spacing:-.065em;margin:18px 0 20px}
-    .bio p{font-size:17px;max-width:540px;color:var(--dim);margin:0;line-height:1.65}
-    .bio .bio-bottom{margin-top:27px;display:flex;gap:10px;flex-wrap:wrap}
-    .about-side{display:grid;gap:15px;grid-template-rows:1fr auto}
-    .toolkit h3,.github-card h3{font-size:25px;line-height:1.1;letter-spacing:-.04em;margin:0 0 18px}
-    .tags{display:flex;gap:7px;flex-wrap:wrap}
-    .tags span{border:1px solid var(--line);padding:8px 12px;border-radius:8px;font-size:13px;color:var(--dim)}
-    .github-card{display:flex;justify-content:space-between;align-items:center;gap:15px;padding:24px 30px}
+    .project-info{display:flex;flex-direction:column;justify-content:space-between;min-width:0;padding:21px 17px 18px 4px}
+    .project-type{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:center;color:var(--dim);font-size:11px;margin-bottom:21px}
+    .project-type b{color:var(--green);font:700 12px var(--mono)}
+    .project-info h3{font-size:clamp(28px,3.4vw,49px);line-height:1.03;letter-spacing:-.06em;margin:0 0 17px;overflow-wrap:anywhere}
+    .project-info p{font-size:15px;line-height:1.65;color:var(--dim);margin:0 0 23px}
+    .project-tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+    .project-tags span{font-size:11px;color:var(--dim);border:1px solid var(--line);border-radius:100px;padding:5px 10px}
+    .project-cta{margin-top:24px;text-align:left;align-self:flex-start}
+    .preview-note{margin:15px 0 0;color:var(--dim);font-size:12px}
+    .about-grid{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:14px}
+    .about-copy{border:1px solid var(--line);border-radius:var(--radius);padding:clamp(27px,4vw,52px);background:radial-gradient(ellipse at 100% 0%,#d5fa620d,transparent 58%),#161814}
+    .about-copy h3{font-size:clamp(33px,4vw,59px);letter-spacing:-.06em;line-height:1.04;margin:0 0 19px}
+    .about-copy p{color:var(--dim);font-size:17px;line-height:1.65;margin:0 0 24px;max-width:550px}
+    .about-links{display:flex;flex-wrap:wrap;gap:8px}
+    .about-side{display:grid;gap:14px;grid-template-rows:1fr auto}
+    .toolkit,.github-card{border:1px solid var(--line);border-radius:var(--radius);background:#171a15;min-width:0;padding:28px}
+    .toolkit h3,.github-card h3{font-size:24px;line-height:1.1;letter-spacing:-.04em;margin:0 0 17px}
+    .toolkit p{margin:0 0 18px;color:var(--dim);font-size:13px}
+    .skills{display:flex;flex-wrap:wrap;gap:8px}
+    .skill{appearance:none;-webkit-appearance:none;user-select:none;-webkit-user-select:none;-moz-user-select:none;touch-action:manipulation;border:1px solid var(--line);border-radius:10px;padding:10px 15px;background:#ffffff04;font-size:13px;min-height:42px;line-height:1.2;color:var(--fg);transition:color .23s,background .23s,transform .23s,border-color .23s}
+    .skill:hover,.skill:focus-visible,.skill:active,.skill[aria-pressed="true"]{background:var(--purple);color:#10110f;border-color:var(--purple);transform:translateY(-2px)}
+    .github-card{display:flex;align-items:center;justify-content:space-between;gap:14px}
     .github-card h3{margin:4px 0 0;font-size:21px;overflow-wrap:anywhere}
-    .contact-box{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:30px;align-items:center;border-radius:var(--radius);padding:clamp(28px,5vw,65px);background:var(--green);color:#10110f;overflow:hidden}
-    .contact-box h2{font-size:clamp(48px,7.3vw,104px);line-height:.9;letter-spacing:-.08em;margin:18px 0 0}
+    .github-card .btn{flex:none;min-height:44px;padding:10px 15px}
+    .contact{padding-bottom:60px}
+    .contact-box{position:relative;isolation:isolate;overflow:hidden;border-radius:var(--radius);padding:clamp(30px,5vw,65px);background:var(--green);color:var(--bg);display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:30px;align-items:center}
+    .contact-box:after{content:"";position:absolute;z-index:-1;right:-15%;height:170%;aspect-ratio:1;top:-35%;border:1px solid #10110f20;border-radius:50%;box-shadow:0 0 0 36px #10110f05,0 0 0 74px #10110f04}
+    .contact-box h2{font-size:clamp(46px,6.5vw,91px);line-height:.93;letter-spacing:-.075em;margin:0 0 17px}
+    .contact-box p{font-size:15px;line-height:1.55;max-width:380px;margin:0;color:#10110fd5}
     .contact-actions{display:grid;gap:9px;min-width:0}
-    .contact-actions .btn{justify-content:space-between;text-align:left;min-width:0;background:#10110f0a;color:#10110f;border-color:#10110f38;overflow-wrap:anywhere}
+    .contact-actions .btn{justify-content:space-between;border-color:#10110f40;color:#10110f;background:#10110f07;text-align:left;overflow-wrap:anywhere;min-width:0}
     .contact-actions .btn:hover{background:#10110f;color:var(--green);border-color:#10110f}
     .contact-actions .email{background:#10110f;color:var(--green);border-color:#10110f}
-    .contact-actions .email:hover{background:#252b1c}
-    footer{padding-block:25px;display:flex;justify-content:space-between;align-items:center;gap:15px;color:var(--dim);flex-wrap:wrap}
-    footer a:hover{color:var(--green)}.footer-links{display:flex;gap:17px;flex-wrap:wrap}
-    .rise{opacity:1}
-    .motion .rise{opacity:0;transform:translateY(23px);transition:opacity .6s cubic-bezier(.2,.7,.25,1),transform .6s cubic-bezier(.2,.7,.25,1)}
-    .motion .rise.shown{opacity:1;transform:none}
-    @media(max-width:1100px){.shell{width:calc(100% - 52px)}.nav-links a{padding:9px 13px}.nav-actions .btn{padding:9px 11px}.identity{min-height:385px}.hero-bottom{margin-top:30px}.hero-name{margin-bottom:18px}.hero-grid{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)}.hero-copy{padding:30px}.contact-box{gap:22px}.contact-actions .btn{font-size:12px}}
-    @media(max-width:800px){.shell{width:calc(100% - 36px)}.wordmark-text{display:none}.nav-inner{gap:8px;min-height:69px}.nav-actions .nav-contact{display:none}.hero{padding:40px 0 32px}.hero-grid{grid-template-columns:1fr 1fr}.hero-copy{padding:22px}.identity{min-height:340px;padding:20px}.hero-name{font-size:14px;margin-bottom:17px}h1{font-size:clamp(40px,7.2vw,76px)}.hero-bottom{margin-top:25px}.hero-bottom p{font-size:14px}.dv-type{font-size:clamp(125px,19vw,200px)}.section-heading h2{font-size:clamp(42px,7vw,70px)}.project-body{padding:18px 15px}.project-number{flex-wrap:wrap}.project-link{width:42px;height:42px;font-size:21px}.about-grid{grid-template-columns:1fr}.about-side{grid-template-columns:1fr 1fr;grid-template-rows:auto}.github-card{align-items:start;flex-direction:column;justify-content:center}.contact-box{grid-template-columns:1fr}.contact-actions{grid-template-columns:repeat(2,minmax(0,1fr))}.contact-actions .email{grid-column:1/-1}}
-    @media(max-width:600px){html{scroll-padding-top:118px}.shell{width:calc(100% - 28px)}.nav-inner{display:grid;grid-template-columns:1fr auto;gap:9px;padding-block:10px}.wordmark{gap:9px}.wordmark-mark{width:36px;height:36px;font-size:22px;border-radius:9px}.wordmark-text{display:block;font-size:13px}.wordmark-text span{font-size:9px}.nav-actions .btn{min-height:36px;padding:8px 11px}.nav-links{grid-row:2;grid-column:1/-1;justify-content:space-between;border-radius:10px;padding:3px}.nav-links a{flex:1;display:grid;place-items:center;padding:8px 9px;border-radius:7px;font-size:12px}.hero{padding-top:30px}.hero-top{margin-bottom:15px}.hero-top .mono{font-size:10px}.status{font-size:11px}.hero-grid{grid-template-columns:1fr;gap:12px}.hero-copy{padding:26px 22px 24px;min-height:unset}h1{font-size:clamp(51px,11.4vw,72px)}.hero-name{margin-bottom:19px}.hero-bottom{margin-top:28px;gap:19px}.hero-bottom p{max-width:100%;font-size:15px}.hero-links .btn{font-size:12px;min-height:44px;padding:10px 13px}.identity{min-height:265px;aspect-ratio:1.4;padding:19px}.identity-visual{inset:35px 12px 55px}.identity-visual::before{width:min(70%,230px)}.dv-type{font-size:clamp(115px,35vw,205px)}.identity-bottom strong{font-size:21px}.hero-strip{flex-wrap:wrap;gap:7px;font-size:10px}.section-heading{align-items:flex-start;flex-direction:column;gap:12px;margin-bottom:22px}.section-heading h2{font-size:clamp(43px,10vw,62px)}.section-heading p{max-width:100%;font-size:13px}section{padding:45px 0}.project-grid{grid-template-columns:1fr;gap:13px}.project-wide{grid-column:auto;display:flex}.project-wide .project-preview{padding:10px 10px 0}.project-preview{padding:10px 10px 0}.project-wide .project-body,.project-body{padding:18px 15px 20px}.project h3{font-size:27px}.project p{font-size:13px}.browser-bar{padding:8px;gap:7px}.browser-address{padding:6px;font-size:9px}.preview-tools{padding:8px;gap:7px}.preview-toggle{padding:6px 8px;font-size:10px;min-height:36px}.live,.preview-open{font-size:9px}.about-side{grid-template-columns:1fr}.github-card{flex-direction:row;align-items:center;justify-content:space-between;padding:22px}.toolkit,.bio{padding:24px}.bio{min-height:unset}.bio p{font-size:15px}.contact-box{padding:26px 21px;gap:24px}.contact-box h2{font-size:clamp(46px,11vw,68px)}.contact-actions{grid-template-columns:1fr}.contact-actions .email{grid-column:auto}.contact-actions .btn{min-height:46px}.footer-links{gap:10px}}
-    @media(max-width:350px){.shell{width:calc(100% - 24px)}h1{font-size:46px}.hero-copy{padding:22px 17px}.hero-top{gap:6px}.hero-top .mono{font-size:9px}.status{font-size:10px}.project-body{gap:8px}.project-link{width:39px;height:39px}.project h3{font-size:24px}}
-    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.motion .rise{transform:none;opacity:1}}
+    .share-area{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:15px;margin-top:26px}
+    .share-label{color:var(--dim);font-size:13px}
+    .share-actions{display:flex;flex-wrap:wrap;gap:8px}
+    .share-actions .btn{font-size:12px;min-height:42px;padding:10px 14px}
+    .share-status{color:var(--green);font-size:13px;min-height:20px;margin:7px 0 0;text-align:right}
+    .share-status:empty{display:none}
+    footer{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;align-items:center;padding:24px 0;color:var(--dim)}
+    footer a:hover{color:var(--green)}.footer-links{display:flex;gap:16px;flex-wrap:wrap}
+    .reveal{opacity:1}
+    .has-motion .reveal{opacity:0;transform:translateY(25px);filter:blur(3px);transition:opacity .8s var(--ease),transform .8s var(--ease),filter .8s var(--ease);transition-delay:var(--reveal-delay,0ms)}
+    .has-motion .reveal.in-view{opacity:1;transform:none;filter:blur(0)}
+    @media(max-width:1050px){.wrap{width:calc(100% - 52px)}.header-row{gap:10px}nav a{padding:9px 14px}.header-actions .btn{padding:9px 12px}.hero{min-height:580px}.work-tab{padding:14px 11px;gap:7px}.work-tab strong{font-size:12px}.project-panel{gap:16px;padding:13px;grid-template-columns:minmax(0,1.4fr) minmax(0,.9fr)}.project-info{padding:15px 6px 12px 0}.project-info h3{font-size:clamp(29px,3.5vw,42px)}}
+    @media(max-width:780px){.wrap{width:calc(100% - 36px)}.brand-name{display:none}.header-actions .header-contact{display:none}.hero{min-height:unset;padding:90px 0 65px}.hero h1{font-size:clamp(52px,9.2vw,88px)}.hero p{margin-top:25px}.section-head h2{font-size:clamp(43px,8vw,77px)}section{padding:65px 0}.work-tabs{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.work-tab{min-height:65px;padding:12px 13px}.work-tab strong{font-size:13px}.project-panel{grid-template-columns:1fr;gap:8px}.project-info{padding:17px 9px 11px}.project-info h3{font-size:35px}.project-type{margin-bottom:10px}.project-info p{margin-bottom:15px}.project-cta{margin-top:20px}.about-grid{grid-template-columns:1fr}.about-side{grid-template-columns:1fr 1fr;grid-template-rows:auto}.github-card{flex-direction:column;align-items:flex-start;justify-content:center}.contact-box{grid-template-columns:1fr}.contact-actions{grid-template-columns:repeat(2,minmax(0,1fr))}.contact-actions .email{grid-column:1/-1}}
+    @media(max-width:580px){html{scroll-padding-top:120px}.wrap{width:calc(100% - 28px)}.header-row{display:grid;grid-template-columns:1fr auto;gap:8px;padding:10px 0;min-height:unset}.brand-name{display:block;font-size:13px}.brand-name small{font-size:9px;margin-top:4px}.brand-mark{width:35px;height:35px;font-size:22px;border-radius:9px}.brand{gap:8px}.header-actions .btn{min-height:35px;font-size:11px;padding:7px 11px}nav{grid-row:2;grid-column:1/-1;padding:3px;border-radius:10px;gap:3px}nav a{flex:1;text-align:center;font-size:12px;padding:8px 9px;border-radius:7px}.hero{padding:65px 0 45px}.hero-kicker{font-size:11px;gap:6px 10px;margin-bottom:22px}.hero h1{font-size:clamp(45px,10.2vw,61px);letter-spacing:-.073em;line-height:.96}.hero p{font-size:15px;margin:23px auto 22px}.hero-actions .btn{font-size:12px;padding:11px 14px;min-height:45px}.hero-meta{font-size:11px;margin-top:25px;gap:7px}.hero-meta span+span:before{margin-right:7px}.hero-bottom{font-size:9px;align-items:start;flex-direction:column;gap:8px;padding:13px 0}.service-strip{gap:7px 10px}.service-strip span:not(:last-child):after{margin-left:10px}.section-head{align-items:start;flex-direction:column;gap:11px;margin-bottom:22px}.section-head h2{font-size:clamp(42px,10vw,62px)}.section-head p{font-size:13px;max-width:100%}section{padding:44px 0}.work-tab{min-height:67px;gap:7px;padding:10px;border-radius:11px}.work-tab strong{font-size:12px}.work-tab .tab-number{font-size:10px}.work-tab .tab-arrow{font-size:15px}.project-panel{padding:9px;border-radius:17px;gap:4px;min-height:unset}.preview{border-radius:11px}.browser-bar{padding:8px;gap:7px}.browser-address{font-size:9px;padding:6px}.preview-tools{padding:8px;gap:7px}.live,.preview-open{font-size:9px}.preview-toggle{font-size:10px;min-height:36px;padding:6px 8px}.project-info{padding:17px 9px 13px}.project-info h3{font-size:29px}.project-info p{font-size:14px}.project-cta{font-size:12px;min-height:44px}.about-copy,.toolkit{padding:24px}.about-copy p{font-size:15px}.about-side{grid-template-columns:1fr}.github-card{flex-direction:row;align-items:center;padding:22px}.github-card h3{font-size:19px}.contact-box{padding:28px 21px;gap:22px}.contact-box h2{font-size:clamp(44px,11vw,65px)}.contact-box p{font-size:14px}.contact-actions{grid-template-columns:1fr}.contact-actions .email{grid-column:auto}.contact-actions .btn{font-size:13px}.share-area{gap:10px}.share-actions{width:100%}.share-actions .btn{flex:1}.share-status{text-align:left}.footer-links{gap:10px}}
+    @media(max-width:350px){.wrap{width:calc(100% - 24px)}.hero h1{font-size:42px}.hero-kicker{font-size:10px}.work-tab strong{font-size:11px}.github-card{gap:8px}.github-card h3{font-size:17px}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.has-motion .reveal{opacity:1;transform:none;filter:none}}
   </style>
 </head>
 <body id="top">
   <a class="skip" href="#main">Skip to content</a>
-  <header class="nav-shell">
-    <div class="shell nav-inner">
-      <a href="#top" class="wordmark" aria-label="Daksh Vasani home"><span class="wordmark-mark">dv.</span><span class="wordmark-text">Daksh Vasani<span>Creative developer</span></span></a>
-      <nav class="nav-links" aria-label="Main navigation"><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
-      <div class="nav-actions">
-        <a class="btn" href="https://github.com/ladkamumbaicha" target="_blank" rel="noopener noreferrer">GitHub <span class="arrow">↗</span></a>
-        <a class="btn btn-solid nav-contact" href="mailto:dakshvasani7@gmail.com">Let's talk <span class="arrow">↗</span></a>
-      </div>
+  <header class="header">
+    <div class="wrap header-row">
+      <a href="#top" class="brand" aria-label="Daksh Vasani home"><span class="brand-mark">dv.</span><span class="brand-name">Daksh Vasani<small>Creative developer</small></span></a>
+      <nav aria-label="Main navigation"><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+      <div class="header-actions"><a class="btn" href="https://github.com/ladkamumbaicha" target="_blank" rel="noopener noreferrer">GitHub <span class="arrow">↗</span></a><a class="btn btn-primary header-contact" href="mailto:support@dakshvasaniportfolio.dpdns.org">Business enquiry <span class="arrow">↗</span></a></div>
     </div>
     <div class="progress" aria-hidden="true"></div>
   </header>
-  <main class="shell" id="main">
+  <main class="wrap" id="main">
     <div class="hero">
-      <div class="hero-top"><span class="mono dim">Independent portfolio</span><span class="status">Available for projects</span></div>
-      <div class="hero-grid">
-        <div class="hero-copy">
-          <div><p class="hero-name">Hi, I'm Daksh Vasani.</p><h1>Creative<span class="green">developer.</span></h1></div>
-          <div class="hero-bottom"><p>I turn ideas into thoughtful digital experiences through code, design and interaction.</p><div class="hero-links"><a href="#work" class="btn btn-solid">View my work <span class="arrow">↘</span></a><a href="https://github.com/ladkamumbaicha" class="btn" target="_blank" rel="noopener noreferrer">GitHub <span class="arrow">↗</span></a></div></div>
-        </div>
-        <div class="identity">
-          <div class="identity-top"><span class="mono">Digital artist / developer</span><span class="location-pin" aria-hidden="true">✳</span></div>
-          <div class="identity-visual" aria-hidden="true"><span class="dv-type">dv.</span></div>
-          <div class="identity-bottom"><strong>Daksh Vasani<span>Based in Mumbai, India</span></strong><span class="mono">DV Studio</span></div>
-        </div>
+      <div class="hero-atmosphere" aria-hidden="true"><div class="halo"></div><div class="halo-dots"></div></div>
+      <div class="hero-content">
+        <div class="hero-kicker fade-in" style="--delay:.03s"><span>Daksh Vasani · Creative developer</span><span class="hero-separator">/</span><span class="availability">Available for projects</span></div>
+        <h1 class="fade-in" style="--delay:.12s"><span class="line">Websites that</span><span class="line highlight">make an impact.</span></h1>
+        <p class="fade-in" style="--delay:.24s">I build modern, responsive websites and interactive digital experiences that help ideas, brands and events stand out online.</p>
+        <div class="hero-actions fade-in" style="--delay:.35s"><a class="btn btn-primary" href="#work">Explore my work <span class="arrow">↘</span></a><a class="btn" href="#contact">Start a project <span class="arrow">↗</span></a></div>
+        <div class="hero-meta fade-in" style="--delay:.46s"><span>Working online</span><span>Independent creative developer</span></div>
       </div>
-      <div class="hero-strip mono"><span>Design · Development · Digital experiences</span><a href="#work">Explore projects ↓</a></div>
     </div>
+    <div class="hero-bottom mono fade-in" style="--delay:.54s"><div class="service-strip"><span>Web design</span><span>Development</span><span>Digital experiences</span></div><a href="#work">Scroll to explore ↓</a></div>
     <section id="work">
-      <div class="section-heading"><h2>Selected <span class="green">work.</span></h2><p>Explore my live projects, interact with their previews or visit the full websites.</p></div>
-      <div class="project-grid">
-        <article class="project rise">
-          <div class="project-preview"><div class="preview">
-            <div class="browser-bar"><span class="lights" aria-hidden="true"><i></i><i></i><i></i></span><span class="browser-address" title="https://ganpatimandallocator.dpdns.org/">ganpatimandallocator.dpdns.org</span><a class="browser-open" href="https://ganpatimandallocator.dpdns.org/" target="_blank" rel="noopener noreferrer" aria-label="Open Ganpati Mandal Locator in a new tab">↗</a></div>
+      <div class="section-head reveal"><h2>Selected <span class="green">work.</span></h2><p>Four real projects. Switch between live previews and visit each website to explore the full experience.</p></div>
+      <div class="work-tabs reveal" role="tablist" aria-label="Selected projects" hidden>
+        <button class="work-tab" id="tab-01" role="tab" type="button" aria-controls="project-01" aria-selected="false" tabindex="-1"><span><span class="tab-number">01 / Web application</span><strong>Ganpati Mandal Locator</strong></span><span class="tab-arrow" aria-hidden="true">↗</span></button>
+        <button class="work-tab" id="tab-02" role="tab" type="button" aria-controls="project-02" aria-selected="false" tabindex="-1"><span><span class="tab-number">02 / Cricket auction</span><strong>MBDPL Cricket Auction</strong></span><span class="tab-arrow" aria-hidden="true">↗</span></button>
+        <button class="work-tab" id="tab-03" role="tab" type="button" aria-controls="project-03" aria-selected="false" tabindex="-1"><span><span class="tab-number">03 / Informational website</span><strong>Mandal Website</strong></span><span class="tab-arrow" aria-hidden="true">↗</span></button>
+        <button class="work-tab" id="tab-04" role="tab" type="button" aria-controls="project-04" aria-selected="false" tabindex="-1"><span><span class="tab-number">04 / Digital invitation</span><strong>Ganpati Invitation</strong></span><span class="tab-arrow" aria-hidden="true">↗</span></button>
+      </div>
+      <div class="projects reveal">
+        <article class="project-panel" id="project-01" role="tabpanel" aria-labelledby="tab-01" tabindex="0">
+          <div class="preview"><div class="browser-bar"><span class="lights" aria-hidden="true"><i></i><i></i><i></i></span><span class="browser-address" title="https://ganpatimandallocator.dpdns.org/">ganpatimandallocator.dpdns.org</span><a class="browser-open" href="https://ganpatimandallocator.dpdns.org/" target="_blank" rel="noopener noreferrer" aria-label="Open Ganpati Mandal Locator in a new tab">↗</a></div>
             <div class="frame-window"><iframe src="https://ganpatimandallocator.dpdns.org/" title="Live website preview: Ganpati Mandal Locator" loading="lazy" tabindex="-1" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
             <div class="preview-tools"><span class="live">Live preview</span><button class="preview-toggle" type="button" aria-pressed="false">Interact</button><a class="preview-open" href="https://ganpatimandallocator.dpdns.org/" target="_blank" rel="noopener noreferrer">Open in new tab ↗</a></div>
-          </div></div>
-          <div class="project-body"><div class="project-meta"><div class="project-number"><b>01</b><span>Web application</span></div><h3>Ganpati Mandal Locator</h3><p>Discover and explore Ganpati Mandals across Mumbai through an interactive website.</p></div><a class="project-link" href="https://ganpatimandallocator.dpdns.org/" target="_blank" rel="noopener noreferrer" aria-label="Visit Ganpati Mandal Locator">↗</a></div>
+          </div>
+          <div class="project-info"><div><div class="project-type"><b>01 / 04</b><span>Web application</span></div><h3>Ganpati Mandal Locator</h3><p>Discover and explore Ganpati Mandals across Mumbai through an interactive website.</p><div class="project-tags"><span>Web development</span><span>Location discovery</span></div></div><a class="btn btn-primary project-cta" href="https://ganpatimandallocator.dpdns.org/" target="_blank" rel="noopener noreferrer">Visit live website <span class="arrow">↗</span></a></div>
         </article>
-        <article class="project rise project-featured">
-          <div class="project-preview"><div class="preview">
-            <div class="browser-bar"><span class="lights" aria-hidden="true"><i></i><i></i><i></i></span><span class="browser-address" title="https://mbdpl-production.vercel.app/">mbdpl-production.vercel.app</span><a class="browser-open" href="https://mbdpl-production.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Open MBDPL Cricket Auction in a new tab">↗</a></div>
+        <article class="project-panel" id="project-02" role="tabpanel" aria-labelledby="tab-02" tabindex="0">
+          <div class="preview"><div class="browser-bar"><span class="lights" aria-hidden="true"><i></i><i></i><i></i></span><span class="browser-address" title="https://mbdpl-production.vercel.app/">mbdpl-production.vercel.app</span><a class="browser-open" href="https://mbdpl-production.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Open MBDPL Cricket Auction in a new tab">↗</a></div>
             <div class="frame-window"><iframe src="https://mbdpl-production.vercel.app/" title="Live website preview: MBDPL Cricket Auction" loading="lazy" tabindex="-1" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
             <div class="preview-tools"><span class="live">Live preview</span><button class="preview-toggle" type="button" aria-pressed="false">Interact</button><a class="preview-open" href="https://mbdpl-production.vercel.app/" target="_blank" rel="noopener noreferrer">Open in new tab ↗</a></div>
-          </div></div>
-          <div class="project-body"><div class="project-meta"><div class="project-number"><b>02</b><span>Cricket auction</span></div><h3>MBDPL Cricket Auction</h3><p>A live player auction platform for the Mira Bhayandar Darji Premier League, with real-time bidding, team purses and squad tracking.</p></div><a class="project-link" href="https://mbdpl-production.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Visit MBDPL Cricket Auction">↗</a></div>
+          </div>
+          <div class="project-info"><div><div class="project-type"><b>02 / 04</b><span>Cricket auction</span></div><h3>MBDPL Cricket Auction</h3><p>A live player auction platform for the Mira Bhayandar Darji Premier League, with real-time bidding, team purses and squad tracking.</p><div class="project-tags"><span>Auction platform</span><span>Live bidding</span><span>Team management</span></div></div><a class="btn btn-primary project-cta" href="https://mbdpl-production.vercel.app/" target="_blank" rel="noopener noreferrer">Visit live website <span class="arrow">↗</span></a></div>
         </article>
-        <article class="project rise project-wide">
-          <div class="project-preview"><div class="preview">
-            <div class="browser-bar"><span class="lights" aria-hidden="true"><i></i><i></i><i></i></span><span class="browser-address" title="https://mirabhayanderchavighneshwar.cc.cd/">mirabhayanderchavighneshwar.cc.cd</span><a class="browser-open" href="https://mirabhayanderchavighneshwar.cc.cd/" target="_blank" rel="noopener noreferrer" aria-label="Open Mandal Website in a new tab">↗</a></div>
+        <article class="project-panel" id="project-03" role="tabpanel" aria-labelledby="tab-03" tabindex="0">
+          <div class="preview"><div class="browser-bar"><span class="lights" aria-hidden="true"><i></i><i></i><i></i></span><span class="browser-address" title="https://mirabhayanderchavighneshwar.cc.cd/">mirabhayanderchavighneshwar.cc.cd</span><a class="browser-open" href="https://mirabhayanderchavighneshwar.cc.cd/" target="_blank" rel="noopener noreferrer" aria-label="Open Mandal Website in a new tab">↗</a></div>
             <div class="frame-window"><iframe src="https://mirabhayanderchavighneshwar.cc.cd/" title="Live website preview: Mandal Website" loading="lazy" tabindex="-1" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
             <div class="preview-tools"><span class="live">Live preview</span><button class="preview-toggle" type="button" aria-pressed="false">Interact</button><a class="preview-open" href="https://mirabhayanderchavighneshwar.cc.cd/" target="_blank" rel="noopener noreferrer">Open in new tab ↗</a></div>
-          </div></div>
-          <div class="project-body"><div class="project-meta"><div class="project-number"><b>03</b><span>Informational website</span></div><h3>Mandal Website</h3><p>A digital home for information about Ganpati Mandals in Mumbai.</p></div><a class="project-link" href="https://mirabhayanderchavighneshwar.cc.cd/" target="_blank" rel="noopener noreferrer" aria-label="Visit Mandal Website">↗</a></div>
+          </div>
+          <div class="project-info"><div><div class="project-type"><b>03 / 04</b><span>Informational website</span></div><h3>Mandal Website</h3><p>A digital home for information about Ganpati Mandals in Mumbai.</p><div class="project-tags"><span>Information website</span><span>Community</span></div></div><a class="btn btn-primary project-cta" href="https://mirabhayanderchavighneshwar.cc.cd/" target="_blank" rel="noopener noreferrer">Visit live website <span class="arrow">↗</span></a></div>
+        </article>
+        <article class="project-panel" id="project-04" role="tabpanel" aria-labelledby="tab-04" tabindex="0">
+          <div class="preview"><div class="browser-bar"><span class="lights" aria-hidden="true"><i></i><i></i><i></i></span><span class="browser-address" title="https://ganpati-invitation.cc.cd/">ganpati-invitation.cc.cd</span><a class="browser-open" href="https://ganpati-invitation.cc.cd/" target="_blank" rel="noopener noreferrer" aria-label="Open Ganpati Invitation in a new tab">↗</a></div>
+            <div class="frame-window"><iframe src="https://ganpati-invitation.cc.cd/" title="Live website preview: Ganpati Invitation" loading="lazy" tabindex="-1" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+            <div class="preview-tools"><span class="live">Live preview</span><button class="preview-toggle" type="button" aria-pressed="false">Interact</button><a class="preview-open" href="https://ganpati-invitation.cc.cd/" target="_blank" rel="noopener noreferrer">Open in new tab ↗</a></div>
+          </div>
+          <div class="project-info"><div><div class="project-type"><b>04 / 04</b><span>Digital invitation</span></div><h3>Ganpati Invitation</h3><p>A dedicated digital invitation website for Ganpati celebrations, designed to share event information online.</p><div class="project-tags"><span>Digital invitation</span><span>Event website</span></div></div><a class="btn btn-primary project-cta" href="https://ganpati-invitation.cc.cd/" target="_blank" rel="noopener noreferrer">Visit live website <span class="arrow">↗</span></a></div>
         </article>
       </div>
-      <p class="preview-note">If a website does not allow embedding or is offline, use its direct link to open it in a new tab.</p>
+      <p class="preview-note">Live previews load directly from each website. If a preview cannot load, use “Visit live website” to open the project.</p>
     </section>
     <section id="about">
-      <div class="section-heading"><h2>Behind the <span class="green">work.</span></h2></div>
+      <div class="section-head reveal"><h2>Design meets <span class="green">code.</span></h2></div>
       <div class="about-grid">
-        <article class="bio rise"><div><div class="mono dim">About me</div><h3>Curiosity.<br>Creativity.<br><span class="green">Code.</span></h3><p>I'm Daksh, a creative developer and digital artist from Mumbai. I enjoy bringing ideas to life through thoughtful design, useful websites and interactive experiences.</p></div><div class="bio-bottom"><a href="#contact" class="btn btn-solid">Get in touch <span class="arrow">↗</span></a><a href="https://github.com/ladkamumbaicha" target="_blank" rel="noopener noreferrer" class="btn">Visit GitHub <span class="arrow">↗</span></a></div></article>
+        <article class="about-copy reveal"><h3>Hi, I'm Daksh.</h3><p>I'm a creative developer and digital artist working online. I bring ideas to life through thoughtful design, responsive development and interactive web experiences.</p><div class="about-links"><a class="btn btn-primary" href="#contact">Work with me <span class="arrow">↗</span></a><a class="btn" href="https://github.com/ladkamumbaicha" target="_blank" rel="noopener noreferrer">View GitHub <span class="arrow">↗</span></a></div></article>
         <div class="about-side">
-          <article class="toolkit rise"><h3>My toolkit</h3><div class="tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>React</span><span>Node.js</span><span>UI / UX</span></div></article>
-          <article class="github-card rise"><div><div class="mono dim">GitHub profile</div><h3>ladkamumbaicha</h3></div><a class="project-link" href="https://github.com/ladkamumbaicha" target="_blank" rel="noopener noreferrer" aria-label="Open Daksh's GitHub profile">↗</a></article>
+          <article class="toolkit reveal" style="--reveal-delay:70ms"><h3>My toolkit</h3><div class="skills" aria-label="Development and design skills"><button class="skill" type="button" aria-pressed="false">HTML5</button><button class="skill" type="button" aria-pressed="false">CSS3</button><button class="skill" type="button" aria-pressed="false">JavaScript</button><button class="skill" type="button" aria-pressed="false">React</button><button class="skill" type="button" aria-pressed="false">Node.js</button><button class="skill" type="button" aria-pressed="false">UI / UX</button></div></article>
+          <article class="github-card reveal" style="--reveal-delay:140ms"><div><span class="mono dim">GitHub profile</span><h3>ladkamumbaicha</h3></div><a class="btn" href="https://github.com/ladkamumbaicha" target="_blank" rel="noopener noreferrer" aria-label="Open Daksh's GitHub profile"><span class="arrow">↗</span></a></article>
         </div>
       </div>
     </section>
-    <section id="contact">
-      <div class="contact-box rise">
-        <div><div class="mono">Let's collaborate</div><h2>Let's build<br>something.</h2></div>
-        <div class="contact-actions"><a class="btn email" href="mailto:dakshvasani7@gmail.com"><span>dakshvasani7@gmail.com</span><span class="arrow">↗</span></a><a class="btn" href="tel:+919082504631"><span>+91 9082504631</span><span class="arrow">↗</span></a><a class="btn" href="https://github.com/ladkamumbaicha" target="_blank" rel="noopener noreferrer"><span>GitHub</span><span class="arrow">↗</span></a></div>
-      </div>
+    <section class="contact" id="contact">
+      <div class="contact-box reveal"><div><h2>Have an idea?<br>Let's build it.</h2><p>Let's talk about your website, event or digital project and bring it to life.</p></div><div class="contact-actions"><a class="btn email" href="mailto:support@dakshvasaniportfolio.dpdns.org"><span class="email-copy"><strong>Business enquiry</strong><small>support@dakshvasaniportfolio.dpdns.org</small></span><span class="arrow">↗</span></a><a class="btn" href="tel:+919082504631"><span>+91 9082504631</span><span class="arrow">↗</span></a><a class="btn" href="https://github.com/ladkamumbaicha" target="_blank" rel="noopener noreferrer"><span>GitHub</span><span class="arrow">↗</span></a></div></div>
+      <div class="share-area reveal"><span class="share-label">Share this portfolio with someone.</span><div class="share-actions"><a class="btn" href="https://wa.me/?text=Daksh%20Vasani%20%E2%80%94%20Creative%20developer%20%7C%20https%3A%2F%2Fdakshvasaniportfolio.dpdns.org%2F" target="_blank" rel="noopener noreferrer" id="whatsapp-share">WhatsApp <span class="arrow">↗</span></a><button class="btn" type="button" id="share-button">Share portfolio <span class="arrow">↗</span></button></div></div>
+      <p class="share-status" role="status" aria-live="polite" id="share-status"></p>
     </section>
   </main>
-  <footer class="shell mono"><span>© <span id="year">2026</span> Daksh Vasani</span><div class="footer-links"><a href="https://github.com/ladkamumbaicha" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="#top">Back to top ↑</a></div></footer>
+  <footer class="wrap mono"><span>© <span id="year">2026</span> Daksh Vasani · DV Studio</span><div class="footer-links"><a href="https://github.com/ladkamumbaicha" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="#top">Back to top ↑</a></div></footer>
   <script>
     (() => {
       document.getElementById('year').textContent = new Date().getFullYear();
-      const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
-      const progress = document.querySelector('.progress');
-      const updateProgress = () => {
-        const max = document.documentElement.scrollHeight - innerHeight;
-        progress.style.width = (max > 0 ? Math.min(100, Math.max(0, scrollY / max * 100)) : 0) + '%';
-      };
-      addEventListener('scroll', updateProgress, {passive: true});
-      addEventListener('resize', updateProgress);
+      const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const progress=document.querySelector('.progress');
+      let ticking=false;
+      function updateProgress(){
+        const max=document.documentElement.scrollHeight-innerHeight;
+        progress.style.width=(max>0?Math.min(100,Math.max(0,scrollY/max*100)):0)+'%';
+        ticking=false;
+      }
+      function scheduleProgress(){if(!ticking){ticking=true;requestAnimationFrame(updateProgress)}}
+      addEventListener('scroll',scheduleProgress,{passive:true});
+      addEventListener('resize',scheduleProgress);
       updateProgress();
-      if ('IntersectionObserver' in window) {
-        if (!reduced) {
-          const revealObserver = new IntersectionObserver(entries => {
-            entries.forEach(e => {
-              if(e.isIntersecting){e.target.classList.add('shown');revealObserver.unobserve(e.target)}
-            })
-          }, {threshold:0.05});
-          document.documentElement.classList.add('motion');
-          document.querySelectorAll('.rise').forEach(el => revealObserver.observe(el));
+      if('IntersectionObserver' in window){
+        if(!reduced){
+          const observer=new IntersectionObserver(entries=>{
+            for(const entry of entries)if(entry.isIntersecting){entry.target.classList.add('in-view');observer.unobserve(entry.target)}
+          },{threshold:.06});
+          document.documentElement.classList.add('has-motion');
+          document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
         }
-        const navObserver = new IntersectionObserver(entries => {
-          entries.forEach(e => {
-            if(e.isIntersecting){
-              document.querySelectorAll('.nav-links a').forEach(link=>{
-                if(link.hash === '#' + e.target.id) link.setAttribute('aria-current','location');
-                else link.removeAttribute('aria-current')
-              })
+        const navObserver=new IntersectionObserver(entries=>{
+          for(const entry of entries){
+            if(entry.isIntersecting){
+              document.querySelectorAll('nav a').forEach(a=>{if(a.hash==='#'+entry.target.id)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')});
             }else{
-              const link=document.querySelector('.nav-links a[href="#'+e.target.id+'"]');
-              if(link?.getAttribute('aria-current')==='location') link.removeAttribute('aria-current');
+              const a=document.querySelector('nav a[href="#'+entry.target.id+'"]');
+              if(a?.getAttribute('aria-current')==='location')a.removeAttribute('aria-current');
             }
-          })
-        }, {rootMargin:'-18% 0px -55% 0px'});
+          }
+        },{rootMargin:'-18% 0px -55% 0px'});
         document.querySelectorAll('main section').forEach(el=>navObserver.observe(el));
       }
-      document.querySelectorAll('.preview').forEach(preview => {
-        const box=preview.querySelector('.frame-window'), frame=preview.querySelector('iframe'), button=preview.querySelector('.preview-toggle');
-        const resize=()=>box.style.setProperty('--preview-scale',box.clientWidth/1200);
-        resize();
-        if('ResizeObserver' in window) new ResizeObserver(resize).observe(box);
-        else addEventListener('resize',resize);
-        button.addEventListener('click',()=>{
+      const previewResizers=new Map();
+      document.querySelectorAll('.preview').forEach(preview=>{
+        const box=preview.querySelector('.frame-window'),frame=preview.querySelector('iframe'),toggle=preview.querySelector('.preview-toggle');
+        const resize=()=>{if(box.clientWidth>0)box.style.setProperty('--preview-scale',box.clientWidth/1200)};
+        previewResizers.set(preview,resize);
+        resize();if('ResizeObserver' in window)new ResizeObserver(resize).observe(box);else addEventListener('resize',resize);
+        toggle.addEventListener('click',()=>{
           const active=preview.classList.toggle('interactive');
-          button.setAttribute('aria-pressed',String(active));
-          button.textContent=active?'Stop interaction':'Interact';
+          toggle.setAttribute('aria-pressed',String(active));toggle.textContent=active?'Stop interaction':'Interact';
           frame.tabIndex=active?0:-1;
         });
+      });
+      const tablist=document.querySelector('.work-tabs'), tabs=[...document.querySelectorAll('.work-tab')], panels=tabs.map(tab=>document.getElementById(tab.getAttribute('aria-controls')));
+      function selectTab(index,focus=false){
+        tabs.forEach((tab,i)=>{
+          const active=i===index,panel=panels[i];
+          tab.setAttribute('aria-selected',String(active));tab.tabIndex=active?0:-1;
+          panel.hidden=!active;
+          if(active){
+            const preview=panel.querySelector('.preview');
+            requestAnimationFrame(()=>previewResizers.get(preview)?.());
+            panel.classList.remove('panel-enter');
+            if(!reduced){void panel.offsetWidth;panel.classList.add('panel-enter')}
+          }else{
+            const preview=panel.querySelector('.preview');
+            preview.classList.remove('interactive');
+            const toggle=preview.querySelector('.preview-toggle');toggle.setAttribute('aria-pressed','false');toggle.textContent='Interact';
+            preview.querySelector('iframe').tabIndex=-1;
+          }
+        });
+        if(focus)tabs[index].focus();
+        scheduleProgress();
+      }
+      if(tabs.length>0&&panels.every(Boolean)){
+        tablist.hidden=false;
+        tabs.forEach((tab,i)=>{
+          tab.addEventListener('click',()=>selectTab(i));
+          tab.addEventListener('keydown',e=>{
+            let next;
+            if(e.key==='ArrowRight')next=(i+1)%tabs.length;
+            else if(e.key==='ArrowLeft')next=(i-1+tabs.length)%tabs.length;
+            else if(e.key==='Home')next=0;
+            else if(e.key==='End')next=tabs.length-1;
+            else return;
+            e.preventDefault();selectTab(next,true);
+          });
+        });
+        selectTab(0);
+      }
+      document.querySelectorAll('.skill').forEach(btn=>btn.addEventListener('click',()=>btn.setAttribute('aria-pressed',String(btn.getAttribute('aria-pressed')!=='true'))));
+      const shareStatus=document.getElementById('share-status');
+      const shareUrl=document.querySelector('link[rel="canonical"]').href;
+      const shareText=document.querySelector('meta[property="og:description"]').content;
+      const shareTitle=document.querySelector('meta[property="og:title"]').content;
+      document.getElementById('whatsapp-share').href='https://wa.me/?text='+encodeURIComponent(shareTitle+'\n'+shareText+'\n'+shareUrl);
+      document.getElementById('share-button').addEventListener('click',async()=>{
+        shareStatus.textContent='';
+        const shareData={title:shareTitle,text:shareText,url:shareUrl};
+        if(navigator.share){
+          try{await navigator.share(shareData);return}catch(err){if(err.name==='AbortError')return}
+        }
+        try{await navigator.clipboard.writeText(shareUrl);shareStatus.textContent='Portfolio link copied. Paste it into WhatsApp, Instagram messages or your preferred app.'}
+        catch{shareStatus.textContent='Copy this portfolio link: '+shareUrl}
       });
     })();
   </script>
