@@ -8,7 +8,7 @@ Deploy this static website to Vercel: extract and upload the **entire folder con
 - Entry fades, scroll reveal, tab transitions, hover animations and reduced-motion support.
 - DV Studio #10110f / #d5fa62 colours and locally bundled DM Sans fonts.
 - Purple selection (#a855f7) with dark selected text (#10110f). Toolkit text is non-selectable; the entire button fills purple on hover, focus or tap (tap toggles a persistent highlight).
-- WhatsApp share link, native share sheet if supported (otherwise copy link), business enquiry email (support@dakshvasaniportfolio.dpdns.org), contact and GitHub links. Availability is displayed as Working online.
+- Contact button displays support.dakshvasaniportfolio.dpdns.org as requested and opens mailto:support@dakshvasaniportfolio.dpdns.org. The phone and GitHub links remain. Sharing buttons are removed; Open Graph metadata remains for manual link sharing. Availability is displayed as Working online.
 - Open Graph and Twitter Card title, description and 1200×630 JPG preview image. The favicon is included.
 
 ## Social share preview
