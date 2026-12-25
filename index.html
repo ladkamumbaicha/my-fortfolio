@@ -2,263 +2,271 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0d0e0c">
-  <meta name="description" content="Daksh Vasani — Creative developer and digital artist in Mumbai. Discover my work and connect with me.">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#10110f">
+  <meta name="description" content="Daksh Vasani — creative developer and digital artist in Mumbai. Discover selected websites and get in touch.">
   <title>Daksh Vasani — Creative Developer</title>
   <style>
-    :root{
-      color-scheme:dark;
-      --bg:#0d0e0c;--surface:#141612;--surface-2:#1b1e18;
-      --text:#f4f4ed;--muted:#a3a69b;--accent:#d8f96d;--line:#32362b;
-      --selection:#97e3ff;--selection-text:#071b24;
-      --radius:26px;--max:1380px;
-    }
+    @font-face{font-family:"DM Sans";font-weight:400;src:url("assets/dm-sans-regular.woff") format("woff");font-display:swap}
+    @font-face{font-family:"DM Sans";font-weight:700;src:url("assets/dm-sans-bold.woff") format("woff");font-display:swap}
+    :root{color-scheme:dark;--bg:#10110f;--fg:#f2f2e9;--dim:#a6aaa1;--green:#d5fa62;--panel:#181b16;--line:#ffffff1c;--purple:#a855f7;--radius:22px;--mono:ui-monospace,SFMono-Regular,Consolas,monospace}
     *{box-sizing:border-box}
-    *::selection{background:var(--selection);color:var(--selection-text);text-shadow:none}
-    *::-moz-selection{background:var(--selection);color:var(--selection-text);text-shadow:none}
-    html{scroll-behavior:smooth;scroll-padding-top:108px}
-    body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,Helvetica,sans-serif;font-size:16px;-webkit-font-smoothing:antialiased}
-    a{color:inherit;text-decoration:none} button{font:inherit;color:inherit}
-    a,button{-webkit-tap-highlight-color:#d8f96d25}
-    a:focus-visible,button:focus-visible{outline:2px solid var(--selection);outline-offset:5px}
-    .wrap{width:min(var(--max),calc(100% - 10vw));margin-inline:auto}
-    .muted{color:var(--muted)}.accent{color:var(--accent)}
-    .mono{font:11px/1.5 ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:.1em;text-transform:uppercase}
-    .pill{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:46px;padding:12px 18px;border:1px solid var(--line);border-radius:100px;background:#ffffff04;font-size:13px;font-weight:600;transition:background .2s,color .2s,border-color .2s,transform .2s}
-    .pill:hover{border-color:var(--accent);background:var(--accent);color:var(--bg);transform:translateY(-2px)}
-    .pill.primary{background:var(--accent);color:var(--bg);border-color:var(--accent)}
-    .pill.primary:hover{background:#efffb4;border-color:#efffb4}
-    .dot{display:inline-block;width:8px;height:8px;flex:none;background:var(--accent);box-shadow:0 0 13px #d8f96760;border-radius:50%}
-    .availability{display:inline-flex;align-items:center;gap:10px;color:#d0d5c5;font-size:12px}
-    .site-header{position:sticky;top:0;z-index:20;background:#0d0e0cdb;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-bottom:1px solid #ffffff0c}
-    .header-inner{min-height:80px;display:flex;justify-content:space-between;align-items:center;gap:20px}
-    .brand{font-size:35px;line-height:1;font-weight:900;letter-spacing:-.095em}
-    .brand span{color:var(--accent)}
-    nav{display:flex;align-items:center;gap:30px;font-size:13px;color:#c0c3b8}
-    nav a{transition:color .2s;white-space:nowrap}nav a:hover{color:var(--accent)}
-    .header-actions{display:flex;align-items:center;gap:8px}
-    .hero{min-height:680px;display:grid;grid-template-columns:1.08fr .92fr;gap:4vw;align-items:center;padding-block:80px;position:relative;isolation:isolate}
-    .hero h1{font-size:clamp(76px,11.3vw,165px);margin:30px 0 26px;line-height:.78;letter-spacing:-.09em;font-weight:900}
-    .hero h1 span{display:block;color:var(--accent);font-weight:900}
-    .hero p{font-size:clamp(16px,1.65vw,21px);line-height:1.6;max-width:490px;margin:0 0 28px;color:var(--muted)}
-    .hero-actions{display:flex;gap:10px;flex-wrap:wrap}
-    .hero-art{position:relative;min-width:0;aspect-ratio:1;display:grid;place-items:center;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:radial-gradient(ellipse at 46% 47%,#374823 0%,#151b10 37%,#121510 70%);isolation:isolate}
-    .hero-art:before{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(#ebffcb0a 1px,transparent 1px),linear-gradient(90deg,#ebffcb0a 1px,transparent 1px);background-size:34px 34px;mask-image:radial-gradient(ellipse,#000 10%,transparent 85%)}
-    .hero-art:after{content:"";width:75%;aspect-ratio:1;position:absolute;border-radius:50%;border:1px solid #d8f96422;box-shadow:0 0 0 20px #d8f96008,0 0 0 45px #d8f96005;z-index:-1}
-    .orb{width:65%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 31% 26%,#efffb9 0%,#b6e85c 10%,#70a03b 27%,#354b24 50%,#0f160a 77%);box-shadow:inset -16px -18px 38px #0009,0 0 60px #a1ef3322;position:relative;animation:drift 7s ease-in-out infinite}
-    .orb:before,.orb:after{content:"";position:absolute;inset:-10%;border:1px solid #c8f58d77;border-radius:50%;transform:rotate(-34deg) scaleY(.40);box-shadow:0 0 18px #bdff5630}
-    .orb:after{inset:-22%;border-color:#a3c38030;transform:rotate(35deg) scaleY(.47)}
-    .orb-type{position:absolute;inset:0;display:grid;place-items:center;font-size:clamp(84px,14vw,205px);color:#f5ffd6;letter-spacing:-.13em;font-weight:900;text-shadow:0 12px 50px #12200e88;transform:translateX(-.065em);mix-blend-mode:screen}
-    .art-footer{position:absolute;bottom:22px;left:22px;right:22px;display:flex;justify-content:space-between;color:#b0c19d;gap:8px}
-    @keyframes drift{50%{transform:translateY(-12px) rotate(5deg)}}
-    .intro-strip{display:flex;justify-content:space-between;align-items:center;gap:18px;border-block:1px solid var(--line);padding:20px 0;color:var(--muted)}
-    section{padding:100px 0;border-bottom:1px solid var(--line)}
-    .section-title{display:flex;align-items:end;justify-content:space-between;gap:25px;margin-bottom:38px}
-    h2{font-size:clamp(44px,7.2vw,104px);line-height:.94;letter-spacing:-.072em;margin:12px 0 0;font-weight:800}
-    .section-title p{margin:0;max-width:280px;line-height:1.6;color:var(--muted);font-size:14px}
-    .project-list{display:grid;gap:18px}
-    .project{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:32px;align-items:center;border:1px solid var(--line);padding:22px;border-radius:var(--radius);background:linear-gradient(135deg,#191c16,#11130f 75%);transition:border-color .25s,box-shadow .25s;overflow:hidden}
-    .project:hover{border-color:#738745;box-shadow:0 15px 55px #0004}
-    .project-copy{padding:17px 12px;min-width:0}
-    .project-index{display:flex;align-items:center;gap:10px;margin-bottom:28px;color:var(--muted)}
-    .project-index b{display:grid;place-items:center;width:36px;height:36px;border:1px solid var(--line);border-radius:50%;color:var(--accent);font:600 12px ui-monospace,monospace}
-    .project h3{font-size:clamp(27px,3.5vw,50px);line-height:1;letter-spacing:-.055em;margin:0 0 15px;overflow-wrap:anywhere}
-    .project p{font-size:15px;line-height:1.65;color:var(--muted);max-width:410px;margin:0 0 23px}
-    .project-featured{border-color:#617339;background:radial-gradient(ellipse at 0% 0%,#232b18 0%,#141912 40%,#11130f 100%)}
-    .project-featured .project-index b{color:#10140b;background:var(--accent);border-color:var(--accent)}
-    .preview{min-width:0;border:1px solid #414638;border-radius:18px;background:#0e100c;overflow:hidden;box-shadow:0 12px 25px #0004}
-    .browser-bar{display:flex;align-items:center;gap:10px;padding:13px 14px;background:#1b1e18;border-bottom:1px solid var(--line);min-width:0}
-    .browser-dots{display:flex;gap:5px;flex:none}.browser-dots i{width:8px;height:8px;border-radius:50%;background:#64695e}
-    .browser-dots i:first-child{background:#ef837f}.browser-dots i:nth-child(2){background:#e6c66e}.browser-dots i:last-child{background:#a3d66f}
-    .browser-address{min-width:0;flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font:11px ui-monospace,monospace;color:#b5b8ae;padding:7px 9px;background:#0e100c;border-radius:7px}
-    .browser-open{flex:none;padding:3px 5px;color:var(--accent);font-size:16px}
-    .frame-window{position:relative;aspect-ratio:16/10;background:#10140e;overflow:hidden}
-    .frame-window iframe{display:block;position:absolute;top:0;left:0;width:1200px;height:750px;border:0;transform-origin:top left;transform:scale(var(--preview-scale,.5));pointer-events:none;background:white}
-    .preview.is-interactive iframe{pointer-events:auto}
-    .preview-tools{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:10px 14px}
-    .preview-toggle{background:transparent;min-height:36px;color:var(--text);border:1px solid var(--line);padding:7px 11px;border-radius:30px;cursor:pointer;font-size:11px}
-    .preview-toggle:hover,.preview-toggle[aria-pressed="true"]{color:var(--bg);background:var(--accent);border-color:var(--accent)}
-    .live-indicator{display:flex;align-items:center;gap:6px;font:10px ui-monospace,monospace;letter-spacing:.06em;color:var(--accent);white-space:nowrap}
-    .live-indicator .dot{width:6px;height:6px}
-    .preview-direct{color:var(--muted);font-size:11px;white-space:nowrap}
-    .preview-direct:hover{color:var(--accent)}
-    .preview-note{font-size:12px;line-height:1.6;margin:18px 0 0;color:var(--muted)}
-    .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-    .tile{padding:30px;border:1px solid var(--line);border-radius:var(--radius);min-height:200px;background:linear-gradient(145deg,#1a1d16,#12140f);transition:border-color .25s,transform .25s}
-    .tile:hover{border-color:#758550;transform:translateY(-3px)}
-    .tile.wide{grid-column:span 2}
-    .tile .mono{color:var(--muted)}
-    .tile h3{font-size:30px;letter-spacing:-.04em;line-height:1.08;margin:22px 0 10px}.tile p{color:var(--muted);line-height:1.6;margin:0}
-    .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
-    .tags span{font-size:13px;padding:9px 13px;border:1px solid var(--line);border-radius:100px;color:#d5d7cd}
-    .contact-panel{position:relative;overflow:hidden;border:1px solid #37402b;border-radius:var(--radius);padding:clamp(30px,5vw,72px);background:radial-gradient(ellipse at 95% 10%,#374a1e,#191e13 28%,#151812 66%)}
-    .contact-panel h2{margin:18px 0 25px;max-width:1040px}
-    .contact-links{display:flex;flex-wrap:wrap;gap:10px}
-    .contact-links a{overflow-wrap:anywhere;max-width:100%}
-    footer{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding-block:26px;color:var(--muted)}
-    footer a:hover{color:var(--accent)}
-    .footer-links{display:flex;gap:18px;flex-wrap:wrap}
-    .reveal{opacity:1}.can-reveal .reveal{opacity:0;transform:translateY(20px);transition:opacity .65s,transform .65s}.can-reveal .reveal.visible{opacity:1;transform:none}
-    @media(max-width:1000px){
-      .hero{min-height:unset;padding-block:65px;gap:25px}.hero h1{font-size:clamp(64px,11vw,115px)}
-      nav{gap:17px}.header-inner{gap:12px}.header-actions .pill{min-height:42px;padding-inline:14px}
-      .project{gap:18px;padding:17px}.project-copy{padding:10px 4px}.project-index{margin-bottom:18px}
-    }
-    @media(max-width:730px){
-      html{scroll-padding-top:135px}.wrap{width:calc(100% - 32px)}
-      .header-inner{min-height:unset;display:grid;grid-template-columns:1fr auto;padding-block:13px 9px;gap:12px}
-      .brand{font-size:31px}.header-actions{justify-self:end}.header-actions .pill{min-height:38px;padding:9px 12px;font-size:12px}.header-actions .header-contact{display:none}
-      nav{grid-column:1/-1;grid-row:2;gap:0;justify-content:space-between;padding:3px 0 4px;font-size:13px}
-      .hero{grid-template-columns:1fr;gap:30px;padding-block:52px 30px}.hero h1{font-size:clamp(67px,16vw,116px);margin:26px 0 23px}.hero p{font-size:16px}
-      .hero-art{aspect-ratio:1.2;max-height:400px}.orb{width:53%}.orb-type{font-size:clamp(85px,23vw,150px)}
-      .art-footer{left:14px;right:14px;bottom:14px;font-size:9px}.intro-strip{flex-wrap:wrap;gap:10px;font-size:10px}
-      section{padding:62px 0}.section-title{align-items:start;flex-direction:column;gap:16px;margin-bottom:26px}.section-title p{max-width:100%}
-      .project{grid-template-columns:1fr;gap:15px;padding:13px;border-radius:21px}.project-copy{padding:8px 4px 3px}.project h3{font-size:32px}.project-index{margin-bottom:16px}.project p{margin-bottom:18px}.preview{border-radius:13px}
-      .browser-bar{padding:9px 10px;gap:7px}.browser-address{font-size:10px;padding:6px}.preview-tools{padding:9px 10px;gap:7px}.preview-toggle{min-height:38px;font-size:10px}.live-indicator,.preview-direct{font-size:10px}
-      .grid{grid-template-columns:1fr}.tile.wide{grid-column:auto}.tile{padding:24px;min-height:unset}.tile h3{font-size:27px}
-      .contact-panel{padding:25px 20px}.contact-panel h2{font-size:clamp(43px,10vw,72px)}.contact-links .pill{font-size:12px;min-height:44px;padding:10px 12px}
-      footer{font-size:10px}
-    }
-    @media(max-width:350px){.wrap{width:calc(100% - 24px)}.hero h1{font-size:62px}.preview-tools{justify-content:flex-start}.header-actions{gap:3px}}
-    @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.can-reveal .reveal{opacity:1;transform:none}}
+    ::selection{background:#a855f7;color:#fff}
+    ::-moz-selection{background:#a855f7;color:#fff}
+    html{scroll-behavior:smooth;scroll-padding-top:100px;-webkit-text-size-adjust:100%}
+    body{margin:0;min-height:100vh;background:var(--bg);color:var(--fg);font:400 16px/1.5 "DM Sans",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+    a{color:inherit;text-decoration:none}
+    button{font:inherit;color:inherit;cursor:pointer}
+    a,button{-webkit-tap-highlight-color:#a855f738}
+    a:focus-visible,button:focus-visible{outline:2px solid var(--purple);outline-offset:4px}
+    .shell{width:min(1380px,calc(100% - 84px));margin-inline:auto}
+    .mono{font:11px/1.5 var(--mono);letter-spacing:.07em;text-transform:uppercase}
+    .dim{color:var(--dim)}
+    .green{color:var(--green)}
+    .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+    .skip{position:fixed;top:10px;left:10px;z-index:50;padding:12px 18px;color:#10110f;background:var(--green);transform:translateY(-150%);border-radius:8px}
+    .skip:focus{transform:none}
+    .nav-shell{position:sticky;top:0;z-index:20;background:#10110fe8;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+    .nav-inner{display:flex;justify-content:space-between;align-items:center;gap:18px;min-height:76px}
+    .wordmark{display:flex;align-items:center;gap:11px;font-weight:700;white-space:nowrap}
+    .wordmark-mark{width:43px;height:43px;display:grid;place-items:center;background:var(--green);color:var(--bg);border-radius:12px;font-size:25px;font-weight:700;letter-spacing:-.09em;line-height:1}
+    .wordmark-text{font-size:14px;line-height:1.2}
+    .wordmark-text span{display:block;font-size:10px;color:var(--dim);font-weight:400;letter-spacing:.01em;margin-top:3px}
+    .nav-links{display:flex;align-items:center;gap:4px;background:#ffffff06;border:1px solid var(--line);padding:5px;border-radius:100px}
+    .nav-links a{padding:9px 18px;font-size:13px;color:var(--dim);border-radius:100px;transition:background .2s,color .2s}
+    .nav-links a:hover,.nav-links a[aria-current="location"]{background:#ffffff0d;color:var(--green)}
+    .nav-actions{display:flex;gap:8px;align-items:center}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:46px;padding:12px 19px;border:1px solid var(--line);border-radius:10px;background:transparent;color:var(--fg);font-size:14px;font-weight:700;transition:background .22s,color .22s,border-color .22s,transform .22s}
+    .btn:hover{background:var(--green);color:var(--bg);border-color:var(--green);transform:translateY(-2px)}
+    .btn-solid{background:var(--green);color:var(--bg);border-color:var(--green)}
+    .btn-solid:hover{background:#e3ff9d;border-color:#e3ff9d;color:#10110f}
+    .nav-actions .btn{min-height:39px;font-size:12px;padding:9px 14px}
+    .arrow{font-size:17px;line-height:1;display:inline-block;transition:transform .2s}
+    a:hover .arrow{transform:translate(2px,-2px)}
+    .progress{position:absolute;bottom:-1px;left:0;height:2px;background:var(--green);width:0%;pointer-events:none}
+    .hero{padding:60px 0 49px}
+    .hero-top{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:23px}
+    .status{display:inline-flex;align-items:center;gap:9px;font-size:12px;color:var(--dim)}
+    .status::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 10px #d5fa6280;flex:none}
+    .hero-grid{display:grid;grid-template-columns:minmax(0,1.85fr) minmax(0,1fr);gap:14px}
+    .hero-copy{min-width:0;display:flex;flex-direction:column;justify-content:space-between;border:1px solid var(--line);border-radius:var(--radius);padding:clamp(25px,4vw,57px);background:radial-gradient(ellipse at 95% 0%,#d5fa6210,transparent 55%),#151713}
+    .hero-name{font-size:15px;color:var(--dim);margin:0 0 22px}
+    h1{font-size:clamp(60px,7.7vw,116px);font-weight:700;line-height:.89;letter-spacing:-.085em;margin:0;overflow-wrap:normal}
+    h1 .green{display:block}
+    .hero-bottom{margin-top:44px;display:flex;flex-wrap:wrap;gap:24px;align-items:end;justify-content:space-between}
+    .hero-bottom p{max-width:330px;color:var(--dim);font-size:16px;line-height:1.6;margin:0}
+    .hero-links{display:flex;gap:8px;flex-wrap:wrap}
+    .identity{position:relative;min-width:0;min-height:440px;overflow:hidden;border-radius:var(--radius);isolation:isolate;background:var(--green);color:#10110f;display:flex;flex-direction:column;justify-content:space-between;padding:24px}
+    .identity-top,.identity-bottom{position:relative;z-index:2;display:flex;justify-content:space-between;align-items:center;gap:10px}
+    .identity-top .mono,.identity-bottom .mono{font-size:10px;font-weight:bold}
+    .identity-bottom strong{font-size:23px;line-height:1.1;letter-spacing:-.045em}
+    .identity-bottom strong span{display:block;font-size:12px;font-weight:400;letter-spacing:0;margin-top:5px}
+    .identity-visual{position:absolute;inset:50px 12px 70px;display:grid;place-items:center;pointer-events:none}
+    .identity-visual::before{content:"";position:absolute;width:88%;aspect-ratio:1;border:1px solid #10110f40;border-radius:50%;box-shadow:0 0 0 15px #10110f08,0 0 0 30px #10110f07;transform:rotate(-20deg)}
+    .identity-visual::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent 0px,transparent 23px,#10110f0b 23px,#10110f0b 24px);mask-image:radial-gradient(circle,#000 25%,transparent 75%)}
+    .dv-type{position:relative;z-index:1;display:block;font-size:clamp(115px,17vw,240px);font-weight:700;line-height:.9;letter-spacing:-.14em;padding-right:.14em;transform:rotate(-8deg);animation:mark-float 6s ease-in-out infinite}
+    @keyframes mark-float{50%{transform:rotate(-5deg) translateY(-9px)}}
+    .location-pin{width:34px;height:34px;display:grid;place-items:center;flex:none;border:1px solid #10110f60;border-radius:50%;font-size:21px}
+    .hero-strip{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:14px;padding:14px 1px;color:var(--dim);border-bottom:1px solid var(--line)}
+    .hero-strip a{color:var(--green)}
+    section{padding:68px 0;border-bottom:1px solid var(--line)}
+    .section-heading{display:flex;justify-content:space-between;gap:25px;align-items:flex-end;margin-bottom:30px}
+    .section-heading h2{font-size:clamp(42px,6.4vw,90px);font-weight:700;line-height:.98;letter-spacing:-.07em;margin:0}
+    .section-heading p{color:var(--dim);font-size:14px;line-height:1.55;margin:0 0 3px;max-width:280px}
+    .project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+    .project{border:1px solid var(--line);background:#151714;border-radius:var(--radius);overflow:hidden;min-width:0;transition:transform .26s,border-color .26s;display:flex;flex-direction:column}
+    .project:hover{border-color:#d5fa6266;transform:translateY(-3px)}
+    .project-featured{border-color:#d5fa6270}
+    .project-preview{padding:12px 12px 0;min-width:0}
+    .preview{border:1px solid #ffffff1b;background:#10110f;border-radius:15px;overflow:hidden;min-width:0}
+    .browser-bar{display:flex;align-items:center;gap:10px;padding:10px 12px;background:#20231e;border-bottom:1px solid var(--line);min-width:0}
+    .lights{display:flex;gap:5px;flex:none}
+    .lights i{width:7px;height:7px;display:block;background:#757970;border-radius:50%}
+    .lights i:first-child{background:#e68078}.lights i:nth-child(2){background:#f0ca71}.lights i:last-child{background:#a7d972}
+    .browser-address{min-width:0;flex:1;text-overflow:ellipsis;overflow:hidden;white-space:nowrap;padding:6px 9px;border-radius:6px;background:#ffffff06;color:var(--dim);font:10px var(--mono)}
+    .browser-open{color:var(--green);font-size:16px;flex:none;padding:2px 4px}
+    .frame-window{position:relative;aspect-ratio:16/10;overflow:hidden;background:#10110f}
+    iframe{position:absolute;display:block;top:0;left:0;width:1200px;height:750px;border:0;transform:scale(var(--preview-scale,.4));transform-origin:top left;background:white;pointer-events:none}
+    .preview.interactive iframe{pointer-events:auto}
+    .preview-tools{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;padding:8px 11px}
+    .live{display:flex;align-items:center;gap:6px;font:10px var(--mono);color:var(--green);text-transform:uppercase}
+    .live::before{content:"";width:6px;height:6px;background:var(--green);border-radius:50%}
+    .preview-toggle{border:1px solid var(--line);background:transparent;border-radius:7px;font-size:11px;padding:7px 10px;min-height:34px}
+    .preview-toggle:hover,.preview-toggle[aria-pressed="true"]{background:var(--green);color:var(--bg)}
+    .preview-open{font-size:11px;color:var(--dim)}.preview-open:hover{color:var(--green)}
+    .project-body{display:flex;align-items:start;gap:13px;flex:1;padding:23px 21px 25px;min-width:0}
+    .project-meta{min-width:0;flex:1}
+    .project-number{display:flex;gap:8px;align-items:center;color:var(--dim);font-size:11px;margin-bottom:10px}
+    .project-number b{font:700 11px var(--mono);color:var(--green)}
+    .project h3{margin:0 0 9px;font-size:clamp(23px,3vw,40px);font-weight:700;letter-spacing:-.052em;line-height:1.06;overflow-wrap:anywhere}
+    .project p{margin:0;font-size:14px;line-height:1.6;color:var(--dim)}
+    .project-link{display:grid;place-items:center;flex:none;width:46px;height:46px;border:1px solid var(--line);border-radius:12px;color:var(--green);font-size:24px;transition:background .2s,color .2s,border .2s}
+    .project-link:hover,.project-featured .project-link{background:var(--green);color:var(--bg);border-color:var(--green)}
+    .project-featured .project-link:hover{background:#e5ffa0}
+    .project-wide{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);align-items:center}
+    .project-wide .project-preview{padding:12px}
+    .project-wide .project-body{padding:30px;align-items:flex-start}
+    .project-wide .project-meta{max-width:430px}
+    .preview-note{color:var(--dim);font-size:12px;margin:17px 0 0}
+    .about-grid{display:grid;grid-template-columns:1.3fr .85fr;gap:15px;align-items:stretch}
+    .bio,.toolkit,.github-card{border:1px solid var(--line);border-radius:var(--radius);background:#161814;min-width:0;padding:clamp(24px,4vw,44px)}
+    .bio{display:flex;flex-direction:column;justify-content:space-between;min-height:290px;background:radial-gradient(ellipse at 100% 100%,#d5fa6210,transparent 55%),#161814}
+    .bio h3{font-size:clamp(34px,5vw,66px);line-height:1.03;letter-spacing:-.065em;margin:18px 0 20px}
+    .bio p{font-size:17px;max-width:540px;color:var(--dim);margin:0;line-height:1.65}
+    .bio .bio-bottom{margin-top:27px;display:flex;gap:10px;flex-wrap:wrap}
+    .about-side{display:grid;gap:15px;grid-template-rows:1fr auto}
+    .toolkit h3,.github-card h3{font-size:25px;line-height:1.1;letter-spacing:-.04em;margin:0 0 18px}
+    .tags{display:flex;gap:7px;flex-wrap:wrap}
+    .tags span{border:1px solid var(--line);padding:8px 12px;border-radius:8px;font-size:13px;color:var(--dim)}
+    .github-card{display:flex;justify-content:space-between;align-items:center;gap:15px;padding:24px 30px}
+    .github-card h3{margin:4px 0 0;font-size:21px;overflow-wrap:anywhere}
+    .contact-box{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:30px;align-items:center;border-radius:var(--radius);padding:clamp(28px,5vw,65px);background:var(--green);color:#10110f;overflow:hidden}
+    .contact-box h2{font-size:clamp(48px,7.3vw,104px);line-height:.9;letter-spacing:-.08em;margin:18px 0 0}
+    .contact-actions{display:grid;gap:9px;min-width:0}
+    .contact-actions .btn{justify-content:space-between;text-align:left;min-width:0;background:#10110f0a;color:#10110f;border-color:#10110f38;overflow-wrap:anywhere}
+    .contact-actions .btn:hover{background:#10110f;color:var(--green);border-color:#10110f}
+    .contact-actions .email{background:#10110f;color:var(--green);border-color:#10110f}
+    .contact-actions .email:hover{background:#252b1c}
+    footer{padding-block:25px;display:flex;justify-content:space-between;align-items:center;gap:15px;color:var(--dim);flex-wrap:wrap}
+    footer a:hover{color:var(--green)}.footer-links{display:flex;gap:17px;flex-wrap:wrap}
+    .rise{opacity:1}
+    .motion .rise{opacity:0;transform:translateY(23px);transition:opacity .6s cubic-bezier(.2,.7,.25,1),transform .6s cubic-bezier(.2,.7,.25,1)}
+    .motion .rise.shown{opacity:1;transform:none}
+    @media(max-width:1100px){.shell{width:calc(100% - 52px)}.nav-links a{padding:9px 13px}.nav-actions .btn{padding:9px 11px}.identity{min-height:385px}.hero-bottom{margin-top:30px}.hero-name{margin-bottom:18px}.hero-grid{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)}.hero-copy{padding:30px}.contact-box{gap:22px}.contact-actions .btn{font-size:12px}}
+    @media(max-width:800px){.shell{width:calc(100% - 36px)}.wordmark-text{display:none}.nav-inner{gap:8px;min-height:69px}.nav-actions .nav-contact{display:none}.hero{padding:40px 0 32px}.hero-grid{grid-template-columns:1fr 1fr}.hero-copy{padding:22px}.identity{min-height:340px;padding:20px}.hero-name{font-size:14px;margin-bottom:17px}h1{font-size:clamp(40px,7.2vw,76px)}.hero-bottom{margin-top:25px}.hero-bottom p{font-size:14px}.dv-type{font-size:clamp(125px,19vw,200px)}.section-heading h2{font-size:clamp(42px,7vw,70px)}.project-body{padding:18px 15px}.project-number{flex-wrap:wrap}.project-link{width:42px;height:42px;font-size:21px}.about-grid{grid-template-columns:1fr}.about-side{grid-template-columns:1fr 1fr;grid-template-rows:auto}.github-card{align-items:start;flex-direction:column;justify-content:center}.contact-box{grid-template-columns:1fr}.contact-actions{grid-template-columns:repeat(2,minmax(0,1fr))}.contact-actions .email{grid-column:1/-1}}
+    @media(max-width:600px){html{scroll-padding-top:118px}.shell{width:calc(100% - 28px)}.nav-inner{display:grid;grid-template-columns:1fr auto;gap:9px;padding-block:10px}.wordmark{gap:9px}.wordmark-mark{width:36px;height:36px;font-size:22px;border-radius:9px}.wordmark-text{display:block;font-size:13px}.wordmark-text span{font-size:9px}.nav-actions .btn{min-height:36px;padding:8px 11px}.nav-links{grid-row:2;grid-column:1/-1;justify-content:space-between;border-radius:10px;padding:3px}.nav-links a{flex:1;display:grid;place-items:center;padding:8px 9px;border-radius:7px;font-size:12px}.hero{padding-top:30px}.hero-top{margin-bottom:15px}.hero-top .mono{font-size:10px}.status{font-size:11px}.hero-grid{grid-template-columns:1fr;gap:12px}.hero-copy{padding:26px 22px 24px;min-height:unset}h1{font-size:clamp(51px,11.4vw,72px)}.hero-name{margin-bottom:19px}.hero-bottom{margin-top:28px;gap:19px}.hero-bottom p{max-width:100%;font-size:15px}.hero-links .btn{font-size:12px;min-height:44px;padding:10px 13px}.identity{min-height:265px;aspect-ratio:1.4;padding:19px}.identity-visual{inset:35px 12px 55px}.identity-visual::before{width:min(70%,230px)}.dv-type{font-size:clamp(115px,35vw,205px)}.identity-bottom strong{font-size:21px}.hero-strip{flex-wrap:wrap;gap:7px;font-size:10px}.section-heading{align-items:flex-start;flex-direction:column;gap:12px;margin-bottom:22px}.section-heading h2{font-size:clamp(43px,10vw,62px)}.section-heading p{max-width:100%;font-size:13px}section{padding:45px 0}.project-grid{grid-template-columns:1fr;gap:13px}.project-wide{grid-column:auto;display:flex}.project-wide .project-preview{padding:10px 10px 0}.project-preview{padding:10px 10px 0}.project-wide .project-body,.project-body{padding:18px 15px 20px}.project h3{font-size:27px}.project p{font-size:13px}.browser-bar{padding:8px;gap:7px}.browser-address{padding:6px;font-size:9px}.preview-tools{padding:8px;gap:7px}.preview-toggle{padding:6px 8px;font-size:10px;min-height:36px}.live,.preview-open{font-size:9px}.about-side{grid-template-columns:1fr}.github-card{flex-direction:row;align-items:center;justify-content:space-between;padding:22px}.toolkit,.bio{padding:24px}.bio{min-height:unset}.bio p{font-size:15px}.contact-box{padding:26px 21px;gap:24px}.contact-box h2{font-size:clamp(46px,11vw,68px)}.contact-actions{grid-template-columns:1fr}.contact-actions .email{grid-column:auto}.contact-actions .btn{min-height:46px}.footer-links{gap:10px}}
+    @media(max-width:350px){.shell{width:calc(100% - 24px)}h1{font-size:46px}.hero-copy{padding:22px 17px}.hero-top{gap:6px}.hero-top .mono{font-size:9px}.status{font-size:10px}.project-body{gap:8px}.project-link{width:39px;height:39px}.project h3{font-size:24px}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.motion .rise{transform:none;opacity:1}}
   </style>
 </head>
 <body id="top">
-  <header class="site-header">
-    <div class="wrap header-inner">
-      <a class="brand" href="#top" aria-label="Daksh Vasani home">dv<span>.</span></a>
-      <nav aria-label="Main navigation">
-        <a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a>
-      </nav>
-      <div class="header-actions">
-        <a class="pill" href="https://github.com/ladkamumbaicha" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-        <a class="pill primary header-contact" href="mailto:dakshvasani7@gmail.com">Let's talk ↗</a>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="nav-shell">
+    <div class="shell nav-inner">
+      <a href="#top" class="wordmark" aria-label="Daksh Vasani home"><span class="wordmark-mark">dv.</span><span class="wordmark-text">Daksh Vasani<span>Creative developer</span></span></a>
+      <nav class="nav-links" aria-label="Main navigation"><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+      <div class="nav-actions">
+        <a class="btn" href="https://github.com/ladkamumbaicha" target="_blank" rel="noopener noreferrer">GitHub <span class="arrow">↗</span></a>
+        <a class="btn btn-solid nav-contact" href="mailto:dakshvasani7@gmail.com">Let's talk <span class="arrow">↗</span></a>
       </div>
     </div>
+    <div class="progress" aria-hidden="true"></div>
   </header>
-  <main class="wrap">
+  <main class="shell" id="main">
     <div class="hero">
-      <div class="hero-copy">
-        <div class="availability"><span class="dot"></span> Available for creative projects</div>
-        <h1>Daksh<span>Vasani.</span></h1>
-        <p>Independent creative developer & digital artist. Building thoughtful digital experiences from Mumbai, India.</p>
-        <div class="hero-actions">
-          <a class="pill primary" href="#work">Explore selected work ↘</a>
-          <a class="pill" href="https://github.com/ladkamumbaicha" target="_blank" rel="noopener noreferrer">View my GitHub ↗</a>
+      <div class="hero-top"><span class="mono dim">Independent portfolio</span><span class="status">Available for projects</span></div>
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <div><p class="hero-name">Hi, I'm Daksh Vasani.</p><h1>Creative<span class="green">developer.</span></h1></div>
+          <div class="hero-bottom"><p>I turn ideas into thoughtful digital experiences through code, design and interaction.</p><div class="hero-links"><a href="#work" class="btn btn-solid">View my work <span class="arrow">↘</span></a><a href="https://github.com/ladkamumbaicha" class="btn" target="_blank" rel="noopener noreferrer">GitHub <span class="arrow">↗</span></a></div></div>
+        </div>
+        <div class="identity">
+          <div class="identity-top"><span class="mono">Digital artist / developer</span><span class="location-pin" aria-hidden="true">✳</span></div>
+          <div class="identity-visual" aria-hidden="true"><span class="dv-type">dv.</span></div>
+          <div class="identity-bottom"><strong>Daksh Vasani<span>Based in Mumbai, India</span></strong><span class="mono">DV Studio</span></div>
         </div>
       </div>
-      <div class="hero-art" aria-hidden="true">
-        <div class="orb"></div><div class="orb-type">dv.</div>
-        <div class="art-footer mono"><span>Design × Code</span><span>Mumbai, IN</span></div>
-      </div>
+      <div class="hero-strip mono"><span>Design · Development · Digital experiences</span><a href="#work">Explore projects ↓</a></div>
     </div>
-    <div class="intro-strip mono"><span>Independent creative developer</span><span>Design ✳ Code ✳ Experience</span><span>Mumbai, India</span></div>
     <section id="work">
-      <div class="section-title">
-        <div><div class="mono muted">Selected work</div><h2>Made with <span class="accent">intent.</span></h2></div>
-        <p>Explore the websites I’ve built. Open a live preview or visit the full project.</p>
-      </div>
-      <div class="project-list">
-        <article class="project reveal">
-          <div class="project-copy">
-            <div class="project-index mono"><b>01</b><span>Web application</span></div>
-            <h3>Ganpati Mandal Locator</h3><p>Discover and explore Ganpati Mandals across Mumbai through an interactive website.</p>
-            <a class="pill primary" href="https://ganpatimandallocator.dpdns.org/" target="_blank" rel="noopener noreferrer">Visit project ↗</a>
-          </div>
-          <div class="preview">
-            <div class="browser-bar">
-              <span class="browser-dots" aria-hidden="true"><i></i><i></i><i></i></span>
-              <span class="browser-address" title="https://ganpatimandallocator.dpdns.org/">ganpatimandallocator.dpdns.org</span>
-              <a class="browser-open" href="https://ganpatimandallocator.dpdns.org/" target="_blank" rel="noopener noreferrer" aria-label="Open Ganpati Mandal Locator in a new tab">↗</a>
-            </div>
+      <div class="section-heading"><h2>Selected <span class="green">work.</span></h2><p>Explore my live projects, interact with their previews or visit the full websites.</p></div>
+      <div class="project-grid">
+        <article class="project rise">
+          <div class="project-preview"><div class="preview">
+            <div class="browser-bar"><span class="lights" aria-hidden="true"><i></i><i></i><i></i></span><span class="browser-address" title="https://ganpatimandallocator.dpdns.org/">ganpatimandallocator.dpdns.org</span><a class="browser-open" href="https://ganpatimandallocator.dpdns.org/" target="_blank" rel="noopener noreferrer" aria-label="Open Ganpati Mandal Locator in a new tab">↗</a></div>
             <div class="frame-window"><iframe src="https://ganpatimandallocator.dpdns.org/" title="Live website preview: Ganpati Mandal Locator" loading="lazy" tabindex="-1" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
-            <div class="preview-tools"><span class="live-indicator"><span class="dot"></span> Live preview</span><button class="preview-toggle" type="button" aria-pressed="false">Interact</button><a class="preview-direct" href="https://ganpatimandallocator.dpdns.org/" target="_blank" rel="noopener noreferrer">Open in new tab ↗</a></div>
-          </div>
+            <div class="preview-tools"><span class="live">Live preview</span><button class="preview-toggle" type="button" aria-pressed="false">Interact</button><a class="preview-open" href="https://ganpatimandallocator.dpdns.org/" target="_blank" rel="noopener noreferrer">Open in new tab ↗</a></div>
+          </div></div>
+          <div class="project-body"><div class="project-meta"><div class="project-number"><b>01</b><span>Web application</span></div><h3>Ganpati Mandal Locator</h3><p>Discover and explore Ganpati Mandals across Mumbai through an interactive website.</p></div><a class="project-link" href="https://ganpatimandallocator.dpdns.org/" target="_blank" rel="noopener noreferrer" aria-label="Visit Ganpati Mandal Locator">↗</a></div>
         </article>
-        <article class="project project-featured reveal">
-          <div class="project-copy">
-            <div class="project-index mono"><b>02</b><span>Cricket auction</span></div>
-            <h3>MBDPL Cricket Auction</h3><p>A live player auction platform for the Mira Bhayandar Darji Premier League, with real-time bidding, team purses and squad tracking.</p>
-            <a class="pill primary" href="https://mbdpl-production.vercel.app/" target="_blank" rel="noopener noreferrer">Visit project ↗</a>
-          </div>
-          <div class="preview">
-            <div class="browser-bar">
-              <span class="browser-dots" aria-hidden="true"><i></i><i></i><i></i></span>
-              <span class="browser-address" title="https://mbdpl-production.vercel.app/">mbdpl-production.vercel.app</span>
-              <a class="browser-open" href="https://mbdpl-production.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Open MBDPL Cricket Auction in a new tab">↗</a>
-            </div>
+        <article class="project rise project-featured">
+          <div class="project-preview"><div class="preview">
+            <div class="browser-bar"><span class="lights" aria-hidden="true"><i></i><i></i><i></i></span><span class="browser-address" title="https://mbdpl-production.vercel.app/">mbdpl-production.vercel.app</span><a class="browser-open" href="https://mbdpl-production.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Open MBDPL Cricket Auction in a new tab">↗</a></div>
             <div class="frame-window"><iframe src="https://mbdpl-production.vercel.app/" title="Live website preview: MBDPL Cricket Auction" loading="lazy" tabindex="-1" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
-            <div class="preview-tools"><span class="live-indicator"><span class="dot"></span> Live preview</span><button class="preview-toggle" type="button" aria-pressed="false">Interact</button><a class="preview-direct" href="https://mbdpl-production.vercel.app/" target="_blank" rel="noopener noreferrer">Open in new tab ↗</a></div>
-          </div>
+            <div class="preview-tools"><span class="live">Live preview</span><button class="preview-toggle" type="button" aria-pressed="false">Interact</button><a class="preview-open" href="https://mbdpl-production.vercel.app/" target="_blank" rel="noopener noreferrer">Open in new tab ↗</a></div>
+          </div></div>
+          <div class="project-body"><div class="project-meta"><div class="project-number"><b>02</b><span>Cricket auction</span></div><h3>MBDPL Cricket Auction</h3><p>A live player auction platform for the Mira Bhayandar Darji Premier League, with real-time bidding, team purses and squad tracking.</p></div><a class="project-link" href="https://mbdpl-production.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Visit MBDPL Cricket Auction">↗</a></div>
         </article>
-        <article class="project reveal">
-          <div class="project-copy">
-            <div class="project-index mono"><b>03</b><span>Informational website</span></div>
-            <h3>Mandal Website</h3><p>A digital home for information about Ganpati Mandals in Mumbai.</p>
-            <a class="pill primary" href="https://mirabhayanderchavighneshwar.cc.cd/" target="_blank" rel="noopener noreferrer">Visit project ↗</a>
-          </div>
-          <div class="preview">
-            <div class="browser-bar">
-              <span class="browser-dots" aria-hidden="true"><i></i><i></i><i></i></span>
-              <span class="browser-address" title="https://mirabhayanderchavighneshwar.cc.cd/">mirabhayanderchavighneshwar.cc.cd</span>
-              <a class="browser-open" href="https://mirabhayanderchavighneshwar.cc.cd/" target="_blank" rel="noopener noreferrer" aria-label="Open Mandal Website in a new tab">↗</a>
-            </div>
+        <article class="project rise project-wide">
+          <div class="project-preview"><div class="preview">
+            <div class="browser-bar"><span class="lights" aria-hidden="true"><i></i><i></i><i></i></span><span class="browser-address" title="https://mirabhayanderchavighneshwar.cc.cd/">mirabhayanderchavighneshwar.cc.cd</span><a class="browser-open" href="https://mirabhayanderchavighneshwar.cc.cd/" target="_blank" rel="noopener noreferrer" aria-label="Open Mandal Website in a new tab">↗</a></div>
             <div class="frame-window"><iframe src="https://mirabhayanderchavighneshwar.cc.cd/" title="Live website preview: Mandal Website" loading="lazy" tabindex="-1" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
-            <div class="preview-tools"><span class="live-indicator"><span class="dot"></span> Live preview</span><button class="preview-toggle" type="button" aria-pressed="false">Interact</button><a class="preview-direct" href="https://mirabhayanderchavighneshwar.cc.cd/" target="_blank" rel="noopener noreferrer">Open in new tab ↗</a></div>
-          </div>
+            <div class="preview-tools"><span class="live">Live preview</span><button class="preview-toggle" type="button" aria-pressed="false">Interact</button><a class="preview-open" href="https://mirabhayanderchavighneshwar.cc.cd/" target="_blank" rel="noopener noreferrer">Open in new tab ↗</a></div>
+          </div></div>
+          <div class="project-body"><div class="project-meta"><div class="project-number"><b>03</b><span>Informational website</span></div><h3>Mandal Website</h3><p>A digital home for information about Ganpati Mandals in Mumbai.</p></div><a class="project-link" href="https://mirabhayanderchavighneshwar.cc.cd/" target="_blank" rel="noopener noreferrer" aria-label="Visit Mandal Website">↗</a></div>
         </article>
       </div>
-      <p class="preview-note">If a website blocks embedding or is temporarily unavailable, use the direct “Visit project” link.</p>
+      <p class="preview-note">If a website does not allow embedding or is offline, use its direct link to open it in a new tab.</p>
     </section>
     <section id="about">
-      <div class="section-title"><div><div class="mono muted">About & capabilities</div><h2>Curiosity meets <span class="accent">craft.</span></h2></div></div>
-      <div class="grid">
-        <article class="tile wide reveal"><div class="mono">About me</div><h3>Hey, I'm Daksh.</h3><p>I'm a creative developer from Mumbai who enjoys bringing ideas to life through code, thoughtful design and interactive experiences.</p></article>
-        <article class="tile reveal"><div class="mono">Based in</div><h3>Mumbai, IN</h3><p>Building for the web.</p></article>
-        <article class="tile wide reveal"><div class="mono">My toolkit</div><h3>Design × Development</h3><div class="tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>React</span><span>Node.js</span><span>UI / UX</span></div></article>
-        <article class="tile reveal"><div class="mono">Open source</div><h3>Find me on GitHub.</h3><p><a class="pill" href="https://github.com/ladkamumbaicha" target="_blank" rel="noopener noreferrer">ladkamumbaicha ↗</a></p></article>
+      <div class="section-heading"><h2>Behind the <span class="green">work.</span></h2></div>
+      <div class="about-grid">
+        <article class="bio rise"><div><div class="mono dim">About me</div><h3>Curiosity.<br>Creativity.<br><span class="green">Code.</span></h3><p>I'm Daksh, a creative developer and digital artist from Mumbai. I enjoy bringing ideas to life through thoughtful design, useful websites and interactive experiences.</p></div><div class="bio-bottom"><a href="#contact" class="btn btn-solid">Get in touch <span class="arrow">↗</span></a><a href="https://github.com/ladkamumbaicha" target="_blank" rel="noopener noreferrer" class="btn">Visit GitHub <span class="arrow">↗</span></a></div></article>
+        <div class="about-side">
+          <article class="toolkit rise"><h3>My toolkit</h3><div class="tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>React</span><span>Node.js</span><span>UI / UX</span></div></article>
+          <article class="github-card rise"><div><div class="mono dim">GitHub profile</div><h3>ladkamumbaicha</h3></div><a class="project-link" href="https://github.com/ladkamumbaicha" target="_blank" rel="noopener noreferrer" aria-label="Open Daksh's GitHub profile">↗</a></article>
+        </div>
       </div>
     </section>
     <section id="contact">
-      <div class="contact-panel">
-        <div class="availability"><span class="dot"></span> Open to creative projects and collaborations</div>
-        <h2>Let's make something <span class="accent">great.</span></h2>
-        <div class="contact-links">
-          <a class="pill primary" href="mailto:dakshvasani7@gmail.com">dakshvasani7@gmail.com ↗</a>
-          <a class="pill" href="tel:+919082504631">+91 9082504631</a>
-          <a class="pill" href="https://github.com/ladkamumbaicha" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-        </div>
+      <div class="contact-box rise">
+        <div><div class="mono">Let's collaborate</div><h2>Let's build<br>something.</h2></div>
+        <div class="contact-actions"><a class="btn email" href="mailto:dakshvasani7@gmail.com"><span>dakshvasani7@gmail.com</span><span class="arrow">↗</span></a><a class="btn" href="tel:+919082504631"><span>+91 9082504631</span><span class="arrow">↗</span></a><a class="btn" href="https://github.com/ladkamumbaicha" target="_blank" rel="noopener noreferrer"><span>GitHub</span><span class="arrow">↗</span></a></div>
       </div>
     </section>
   </main>
-  <footer class="wrap mono"><span>© <span id="year">2026</span> Daksh Vasani</span><div class="footer-links"><a href="https://github.com/ladkamumbaicha" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="#top">Back to top ↑</a></div></footer>
+  <footer class="shell mono"><span>© <span id="year">2026</span> Daksh Vasani</span><div class="footer-links"><a href="https://github.com/ladkamumbaicha" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="#top">Back to top ↑</a></div></footer>
   <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
-    if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      document.documentElement.classList.add('can-reveal');
-      const observer = new IntersectionObserver(entries => {
-        entries.forEach(entry => {
-          if (entry.isIntersecting) { entry.target.classList.add('visible'); observer.unobserve(entry.target); }
+    (() => {
+      document.getElementById('year').textContent = new Date().getFullYear();
+      const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const progress = document.querySelector('.progress');
+      const updateProgress = () => {
+        const max = document.documentElement.scrollHeight - innerHeight;
+        progress.style.width = (max > 0 ? Math.min(100, Math.max(0, scrollY / max * 100)) : 0) + '%';
+      };
+      addEventListener('scroll', updateProgress, {passive: true});
+      addEventListener('resize', updateProgress);
+      updateProgress();
+      if ('IntersectionObserver' in window) {
+        if (!reduced) {
+          const revealObserver = new IntersectionObserver(entries => {
+            entries.forEach(e => {
+              if(e.isIntersecting){e.target.classList.add('shown');revealObserver.unobserve(e.target)}
+            })
+          }, {threshold:0.05});
+          document.documentElement.classList.add('motion');
+          document.querySelectorAll('.rise').forEach(el => revealObserver.observe(el));
+        }
+        const navObserver = new IntersectionObserver(entries => {
+          entries.forEach(e => {
+            if(e.isIntersecting){
+              document.querySelectorAll('.nav-links a').forEach(link=>{
+                if(link.hash === '#' + e.target.id) link.setAttribute('aria-current','location');
+                else link.removeAttribute('aria-current')
+              })
+            }else{
+              const link=document.querySelector('.nav-links a[href="#'+e.target.id+'"]');
+              if(link?.getAttribute('aria-current')==='location') link.removeAttribute('aria-current');
+            }
+          })
+        }, {rootMargin:'-18% 0px -55% 0px'});
+        document.querySelectorAll('main section').forEach(el=>navObserver.observe(el));
+      }
+      document.querySelectorAll('.preview').forEach(preview => {
+        const box=preview.querySelector('.frame-window'), frame=preview.querySelector('iframe'), button=preview.querySelector('.preview-toggle');
+        const resize=()=>box.style.setProperty('--preview-scale',box.clientWidth/1200);
+        resize();
+        if('ResizeObserver' in window) new ResizeObserver(resize).observe(box);
+        else addEventListener('resize',resize);
+        button.addEventListener('click',()=>{
+          const active=preview.classList.toggle('interactive');
+          button.setAttribute('aria-pressed',String(active));
+          button.textContent=active?'Stop interaction':'Interact';
+          frame.tabIndex=active?0:-1;
         });
-      }, { threshold: 0.05 });
-      document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
-    }
-    document.querySelectorAll('.preview').forEach(preview => {
-      const viewport = preview.querySelector('.frame-window');
-      const frame = preview.querySelector('iframe');
-      const button = preview.querySelector('.preview-toggle');
-      const resize = () => viewport.style.setProperty('--preview-scale', viewport.clientWidth / 1200);
-      resize();
-      if ('ResizeObserver' in window) new ResizeObserver(resize).observe(viewport);
-      else window.addEventListener('resize', resize);
-      button.addEventListener('click', () => {
-        const active = preview.classList.toggle('is-interactive');
-        button.setAttribute('aria-pressed', String(active));
-        button.textContent = active ? 'Stop interaction' : 'Interact';
-        frame.tabIndex = active ? 0 : -1;
       });
-    });
+    })();
   </script>
 </body>
 </html>
